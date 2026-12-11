@@ -19,6 +19,18 @@ groups:
       - record: chronos:persist_gap:rate5m
         expr: chronos:jobs_executed:rate5m - chronos:update_results:rate5m
 
+      # Longer window so a backlog that drains inside 30m cancels out.
+      # rate(executed) - rate(persisted) is the change in outstanding results,
+      # not lost results. Dropped rows never return; a queue lag does.
+      - record: chronos:jobs_executed:rate30m
+        expr: sum by (instance) (rate(chronos_jobs_executed_total[30m]))
+
+      - record: chronos:update_results:rate30m
+        expr: sum by (instance) (rate(chronos_update_results_total[30m]))
+
+      - record: chronos:persist_gap:rate30m
+        expr: chronos:jobs_executed:rate30m - chronos:update_results:rate30m
+
       - record: chronos:job_success_ratio:rate5m
         expr: |
           sum by (instance) (rate(chronos_jobs_executed_total{status="ok"}[5m]))
@@ -192,17 +204,27 @@ groups:
             chronos_update_queue_depth={{ $value }} with executed jobs outpacing persistence
             for 10 minutes. Check chronos:persist_gap:rate5m on the instance.
 
+      # Transient UpdateThread lag is expected at burst rates (~500–1,500 jobs/s)
+      # and clears once SQLite/MySQL catches up. Page only when the net gap
+      # over 30m stays material: >1/s and >2% of executed throughput.
       - alert: ChronosPersistGap
-        expr: chronos:persist_gap:rate5m > 0.5
-        for: 10m
+        expr: |
+          chronos:persist_gap:rate30m > 1
+          and chronos:persist_gap:rate30m
+            > 0.02 * clamp_min(chronos:jobs_executed:rate30m, 1e-9)
+        for: 15m
         labels:
           severity: critical
         annotations:
           summary: Jobs executed but not persisted on {{ $labels.instance }}
           description: |
-            Executed job rate exceeds persisted result rate by {{ $value | humanize }}/s.
-            Possible SQLite/MySQL data loss — see chronos_sqlite_write_errors_total
-            and chronos_mysql_write_errors_total.
+            Over 30 minutes, executed jobs still outpace persisted results
+            by {{ $value | humanize }}/s (above 1/s and 2% of throughput),
+            and that gap has held for 15 minutes. A short disk backlog
+            cancels out inside the 30-minute window. A gap that does not
+            is possible SQLite/MySQL data loss — see
+            chronos_sqlite_write_errors_total and chronos_mysql_write_errors_total.
+            Queue depth still behind is ChronosUpdateQueueBacklog.
 
       - alert: ChronosSqliteWriteErrors
         expr: sum by (instance) (rate(chronos_sqlite_write_errors_total[5m])) > 0

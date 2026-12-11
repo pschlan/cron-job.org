@@ -48,7 +48,7 @@ Reload or restart Prometheus after deploying the file.
 | `ChronosHungWorkerThreads` | warning | Active workers but no scheduling for 25m |
 | `ChronosWorkerLifetimeHigh` | warning | p95 worker thread lifetime >10m |
 | `ChronosUpdateQueueBacklog` | warning | Queue depth >500 with persist gap >0.1/s for 10m |
-| `ChronosPersistGap` | critical | Executed rate exceeds persisted rate |
+| `ChronosPersistGap` | critical | 30m executed rate exceeds persisted rate by >1/s and >2% for 15m |
 | `ChronosSqliteWriteErrors` | critical | SQLite joblog write failures |
 | `ChronosMysqlWriteErrors` | critical | MySQL job update failures |
 | `ChronosNotificationQueueBacklog` | warning | Notification preprocess queue depth >50 for 10m |

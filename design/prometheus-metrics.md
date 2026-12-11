@@ -138,7 +138,7 @@ Worker threads are created per minute tick and exit when their batch finishes.
 | `chronos_sqlite_write_errors_total` | Counter | `operation` | SQLite write failures. `operation`: `joblog_insert`, `joblog_stats_insert`, `joblog_ssl_insert`, `histogram_update`, `joblog_commit`, `histogram_commit` |
 | `chronos_mysql_write_errors_total` | Counter | `operation` | MySQL write failures. `operation`: `job_update`, `job_disable`, `ssl_cert_expiry_update` (UpdateThread); `notification_insert` (NotificationThread `storeNotification`) |
 
-**Executed vs updated:** On SQLite failure, `storeResult()` returns early and the result is dropped (no retry). `chronos_jobs_executed_total` will exceed `chronos_update_results_total` during data-loss incidents. Alert on sustained divergence.
+**Executed vs updated:** On SQLite failure, `storeResult()` returns early and the result is dropped (no retry). `chronos_jobs_executed_total` will exceed `chronos_update_results_total` during data-loss incidents. A short UpdateThread backlog also opens a gap and then closes once disk catches up; alert on a net gap that survives a 30-minute window (see `ChronosPersistGap`), not on a 5-minute rate spike.
 
 MySQL errors in `storeResult()` are not caught today; instrumentation should wrap MySQL operations in try/catch and increment `chronos_mysql_write_errors_total` rather than letting exceptions terminate the thread.
 
@@ -256,7 +256,7 @@ Same metrics as Node service with `service=master`.
 | Scheduler running late | `chronos_scheduler_loop_lag_seconds` > −5 on executor nodes (normal is ~−60), or `rate(chronos_schedule_jobs_selected_total[5m])` drops unexpectedly |
 | Per-job execution delay | Elevated p95 on `chronos_worker_jitter_seconds` |
 | Result backlog growing | `chronos_update_queue_depth` sustained above threshold |
-| Silent result data loss | `rate(chronos_jobs_executed_total[5m])` − `rate(chronos_update_results_total[5m])` > 0 sustained |
+| Silent result data loss | 30m executed rate − persisted rate > 1/s and > 2% of throughput, held for 15m. A 5m gap that later closes is backlog, not loss |
 | Notification preprocess backlog growing | `chronos_notification_queue_depth` sustained above threshold |
 | Notification send backlog / hung SMTP or webhooks | `chronos_notification_dispatch_inflight` or `chronos_notification_dispatch_queue_depth` sustained above threshold |
 | Webhook retry queue near cap | `chronos_notification_retry_queue_depth` sustained near `webhook_retry_queue_max` |
