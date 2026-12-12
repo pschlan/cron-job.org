@@ -145,7 +145,7 @@ void UpdateThread::storeResults(const std::vector<std::unique_ptr<JobResult>> &r
 
 	for (const auto &result : results)
 	{
-		struct tm tmStruct = { 0 };
+		struct tm tmStruct{};
 		time_t tmTime = result->datePlanned / 1000;
 		if(gmtime_r(&tmTime, &tmStruct) == nullptr)
 			throw std::runtime_error("gmtime_r returned nullptr");

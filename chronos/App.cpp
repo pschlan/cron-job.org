@@ -311,7 +311,7 @@ void App::processJobs(time_t forTime, time_t plannedTime)
 				<< "plannedTime = " << plannedTime
 				<< std::endl;
 
-	struct tm t = { 0 };
+	struct tm t{};
 	if(gmtime_r(&plannedTime, &t) == nullptr)
 		throw std::runtime_error("gmtime_r returned nullptr");
 
@@ -725,11 +725,11 @@ int App::run()
 		startUpdateThread();
 		startTestRunThread();
 
-		struct tm lastTime = { 0 };
+		struct tm lastTime{};
 		while(!stop)
 		{
 			time_t currentTime = time(nullptr);
-			struct tm t = { 0 };
+			struct tm t{};
 			if(gmtime_r(&currentTime, &t) == nullptr)
 				throw std::runtime_error("gmtime_r returned nullptr");
 
