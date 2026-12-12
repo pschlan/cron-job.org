@@ -12,11 +12,11 @@
 #ifndef _SQLITE_H_
 #define _SQLITE_H_
 
+#include <cstdint>
 #include <memory>
 #include <string>
 #include <unordered_map>
 
-#include <stdint.h>
 
 struct sqlite3;
 struct sqlite3_stmt;

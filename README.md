@@ -34,7 +34,7 @@ In order to build chronos, you need development files of:
 * sqlite3
 * thrift (compiler and libthrift)
 
-To build, you need a C++14 compiler and cmake.
+To build, you need a C++17 compiler and cmake.
 
 ### Building
 1. Create and enter a build folder: `mkdir build && cd build`

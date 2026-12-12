@@ -12,8 +12,8 @@
 #ifndef _MYSQL_H_
 #define _MYSQL_H_
 
+#include <cstdio>
 #include <memory>
-#include <stdio.h>
 #include <string>
 #include <stdexcept>
 #include <stdarg.h>

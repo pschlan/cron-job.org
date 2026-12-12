@@ -12,8 +12,7 @@
 #ifndef _JOBRESULT_H_
 #define _JOBRESULT_H_
 
-#include <stdint.h>
-
+#include <cstdint>
 #include <string>
 
 namespace Chronos
