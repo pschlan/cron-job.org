@@ -27,6 +27,7 @@
 #include <string.h>
 #include <time.h>
 #include <unistd.h>
+#include <arpa/inet.h>
 
 #include <curl/curl.h>
 #include <openssl/crypto.h>
@@ -306,7 +307,19 @@ bool App::verifyPeerAddress(unsigned int addressLength, const struct sockaddr *a
 	}
 
 	const struct sockaddr_in *inAddress = reinterpret_cast<const struct sockaddr_in *>(address);
-	return !isIpAddressBlocked(inAddress->sin_addr.s_addr);
+	if(isIpAddressBlocked(inAddress->sin_addr.s_addr))
+	{
+		return false;
+	}
+
+	const int port = ntohs(inAddress->sin_port);
+	if(port == 25 || port == 465 || port == 587)
+	{
+		std::cerr << "Blocked outgoing port: " << port << ", address: " << inAddress->sin_addr.s_addr << std::endl;
+		return false;
+	}
+
+	return true;
 }
 
 void App::processJobs(time_t forTime, time_t plannedTime)
