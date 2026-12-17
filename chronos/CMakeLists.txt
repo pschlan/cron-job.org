@@ -99,3 +99,10 @@ target_link_libraries(${NAME}
 include_directories(${CMAKE_CURRENT_SOURCE_DIR})
 
 install(TARGETS ${NAME} DESTINATION bin)
+
+add_executable(challenge_page_patterns_test
+	test/ChallengePagePatternsTest.cpp
+	BodyPatternMatcher.cpp
+	ChallengePagePatterns.cpp
+)
+target_include_directories(challenge_page_patterns_test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR})

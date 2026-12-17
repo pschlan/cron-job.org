@@ -20,6 +20,11 @@ namespace Chronos
                 "<title>One moment, please...</title>",
                 "Please wait while your request is being verified...",
                 "var a0I=a0v;(function(d,Q){"
+            },
+            {
+                // Cloudflare managed challenge page (#539)
+                "<title>Just a moment...</title>",
+                "_cf_chl_opt"
             }
         };
         return challengePagePattern;
