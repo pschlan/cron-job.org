@@ -11,11 +11,11 @@
 
 #include "MySQL.h"
 
+#include <chrono>
+#include <cstring>
 #include <iostream>
 #include <stdexcept>
-
-#include <string.h>
-#include <unistd.h>
+#include <thread>
 
 using namespace Chronos;
 
@@ -65,7 +65,7 @@ void MySQL_DB::connect()
 			if(mysql_errno(handle) == 1203)
 			{
 				// delay for MYSQL_CONNECTION_ATTEMPT_DELAY ms to allow connection slots to free up
-				usleep(MYSQL_CONNECTION_ATTEMPT_DELAY * 1000);
+				std::this_thread::sleep_for(std::chrono::milliseconds{MYSQL_CONNECTION_ATTEMPT_DELAY});
 				continue;
 			}
 
@@ -122,7 +122,7 @@ std::unique_ptr<MySQL_Result> MySQL_DB::query(const char *szQuery, ...)
 
 	// prepare query
 	va_start(arglist, szQuery);
-	for(int i=0; i<(int)strlen(szQuery); i++)
+	for(size_t i=0; i<strlen(szQuery); i++)
 	{
 		char c = szQuery[i],
 			c2 = szQuery[i+1];
@@ -169,7 +169,7 @@ std::unique_ptr<MySQL_Result> MySQL_DB::query(const char *szQuery, ...)
 	int iAttempts = 0;
 
 tryQuery:
-	if(mysql_real_query(handle, strQuery.c_str(), (unsigned long)strQuery.length()) == 0)
+	if(mysql_real_query(handle, strQuery.c_str(), strQuery.length()) == 0)
 	{
 		MYSQL_RES *result = mysql_store_result(handle);
 		if(result != nullptr)

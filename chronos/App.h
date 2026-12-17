@@ -13,6 +13,7 @@
 #define _APP_H_
 
 #include <cstdint>
+#include <ctime>
 #include <memory>
 #include <map>
 #include <thread>
@@ -20,7 +21,6 @@
 #include <vector>
 #include <atomic>
 
-#include <time.h>
 #include <sys/socket.h>
 
 #include "MySQL.h"

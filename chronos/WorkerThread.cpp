@@ -207,7 +207,7 @@ void WorkerThread::threadMain()
 		if(deferMs > 0)
 		{
 			std::cout << "WorkerThread::threadMain(): Deferring thread by " << deferMs << " ms..." << std::endl;
-			usleep(deferMs * 1000);
+			std::this_thread::sleep_for(std::chrono::milliseconds{deferMs});
 		}
 
 		jobCount = requestQueue.size();

@@ -12,12 +12,10 @@
 #ifndef _UTILS_H_
 #define _UTILS_H_
 
+#include <cstdint>
 #include <string>
 #include <unordered_map>
 #include <vector>
-
-#include <stdint.h>
-#include <sys/stat.h>
 
 #include <netinet/in.h>
 
@@ -32,8 +30,6 @@ namespace Chronos
 		std::string userDbFilePath(const std::string &userDbFilePathScheme, const std::string &userDbFileNameScheme, const int userID, const int mday, const int month);
 		std::string userTimeDbFilePath(const std::string &userDbFilePathScheme, const std::string &userTimeDbFileNameScheme, const int userID, const int year);
 		std::string toString(int num, int places);
-		bool directoryExists(const std::string &path);
-		bool mkPath(const std::string &path, const mode_t mode = 0755);
 		std::vector<std::string> split(const std::string &str, char delimiter);
 		std::string formatString(const std::string &in, const std::unordered_map<char, std::string> &arguments);
 		std::string replaceVariables(const std::string &in);

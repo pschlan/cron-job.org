@@ -11,22 +11,17 @@
 
 #include "App.h"
 
-#include <stdexcept>
-#include <iostream>
-#include <functional>
 #include <algorithm>
+#include <chrono>
+#include <functional>
+#include <iostream>
+#include <sstream>
+#include <stdexcept>
 #include <unordered_map>
 #include <unordered_set>
-#include <sstream>
 
 #include <cctz/civil_time.h>
 #include <cctz/time_zone.h>
-
-#include <signal.h>
-#include <stdlib.h>
-#include <string.h>
-#include <time.h>
-#include <unistd.h>
 
 #include <curl/curl.h>
 #include <openssl/crypto.h>
@@ -43,8 +38,6 @@
 #include "MetricsExposer.h"
 #include "MasterClientMetrics.h"
 #include "ScheduleMetricsBatch.h"
-
-#include <chrono>
 
 #include <thrift/protocol/TBinaryProtocol.h>
 #include <thrift/transport/TSocket.h>
@@ -318,7 +311,7 @@ void App::processJobs(time_t forTime, time_t plannedTime)
 				<< "plannedTime = " << plannedTime
 				<< std::endl;
 
-	struct tm t = { 0 };
+	struct tm t{};
 	if(gmtime_r(&plannedTime, &t) == nullptr)
 		throw std::runtime_error("gmtime_r returned nullptr");
 
@@ -366,7 +359,7 @@ void App::processJobs(time_t forTime, time_t plannedTime)
 	std::cout << "App::processJobs(): Waiting for plannedTime = " << plannedTime << ", curTime = " << time(nullptr) << "..." << std::endl;
 	while(time(nullptr) < plannedTime && !stop)
 	{
-		usleep(1*1000);
+		std::this_thread::sleep_for(std::chrono::milliseconds{1});
 	}
 	std::cout << "App::processJobs(): Done waiting for plannedTime = " << plannedTime << "." << std::endl;
 
@@ -518,7 +511,7 @@ void App::processJobsForTimeZone(int hour, int minute, int month, int mday, int 
 			std::unique_ptr<HTTPRequest> req = HTTPRequest::fromURL(Utils::replaceVariables(row[0]), atoi(row[10]), maxSize, requestTimeout);
 			req->result->maxFailures 	= maxFailures;
 			req->result->jobID 			= atoi(row[1]);
-			req->result->datePlanned	= (uint64_t)timestamp * 1000;
+			req->result->datePlanned	= static_cast<uint64_t>(timestamp) * 1000;
 			req->result->notifyFailure 	= strcmp(row[5], "1") == 0;
 			req->result->notifyFailureCount = std::max(1, atoi(row[20]));
 			req->result->notifySuccess 	= strcmp(row[6], "1") == 0;
@@ -732,11 +725,11 @@ int App::run()
 		startUpdateThread();
 		startTestRunThread();
 
-		struct tm lastTime = { 0 };
+		struct tm lastTime{};
 		while(!stop)
 		{
 			time_t currentTime = time(nullptr);
-			struct tm t = { 0 };
+			struct tm t{};
 			if(gmtime_r(&currentTime, &t) == nullptr)
 				throw std::runtime_error("gmtime_r returned nullptr");
 
@@ -758,7 +751,7 @@ int App::run()
 			}
 			else
 			{
-				usleep(100*1000);
+				std::this_thread::sleep_for(std::chrono::milliseconds{100});
 			}
 		}
 
@@ -770,7 +763,7 @@ int App::run()
 	{
 		while(!stop)
 		{
-			usleep(100*1000);
+			std::this_thread::sleep_for(std::chrono::milliseconds{100});
 		}
 	}
 

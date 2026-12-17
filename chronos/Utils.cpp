@@ -13,6 +13,7 @@
 
 #include <algorithm>
 #include <ctime>
+#include <filesystem>
 #include <functional>
 #include <random>
 #include <stdexcept>
@@ -34,7 +35,7 @@ uint64_t Utils::getTimestampMS()
 	struct timeval tv;
 
 	if(gettimeofday(&tv, nullptr) == 0)
-		result = (uint64_t)tv.tv_sec * 1000 + (uint64_t)tv.tv_usec / 1000;
+		result = static_cast<uint64_t>(tv.tv_sec) * 1000 + static_cast<uint64_t>(tv.tv_usec) / 1000;
 
 	return(result);
 }
@@ -106,9 +107,9 @@ std::string Utils::userDbFilePath(const std::string &userDbFilePathScheme, const
 	const std::string userPart = userPathPart(userID);
 
 	// e.g. /var/lib/cron-job.org/%u
-	std::string dbDirPath = formatString(userDbFilePathScheme, {{'u', userPart}});
-	if(!Utils::directoryExists(dbDirPath))
-		Utils::mkPath(dbDirPath);
+	const std::string dbDirPath = formatString(userDbFilePathScheme, {{'u', userPart}});
+	if(!std::filesystem::is_directory(dbDirPath))
+		std::filesystem::create_directories(dbDirPath);
 
 	// e.g. joblog-%m-%d.db
 	std::string dbFileName = formatString(userDbFileNameScheme, {{'d', Utils::toString(mday, 2)}, {'m', Utils::toString(month, 2)}});
@@ -122,8 +123,8 @@ std::string Utils::userTimeDbFilePath(const std::string &userDbFilePathScheme, c
 
 	// e.g. /var/lib/cron-job.org/%u
 	std::string dbDirPath = formatString(userDbFilePathScheme, {{'u', userPart}});
-	if(!Utils::directoryExists(dbDirPath))
-		Utils::mkPath(dbDirPath);
+	if(!std::filesystem::is_directory(dbDirPath))
+		std::filesystem::create_directories(dbDirPath);
 
 	// e.g. timeseries-%y.db
 	std::string dbFileName = formatString(userTimeDbFileNameScheme, {{'y', Utils::toString(year, 4)}});
@@ -137,39 +138,6 @@ std::string Utils::toString(int num, int places)
 	while(result.size() < places)
 		result.insert(result.begin(), '0');
 	return result;
-}
-
-bool Utils::directoryExists(const std::string &path)
-{
-	struct stat st;
-
-	if(stat(path.c_str(), &st) != 0)
-		return false;
-
-	return((st.st_mode & S_IFDIR) == S_IFDIR);
-}
-
-bool Utils::mkPath(const std::string &path, const mode_t mode)
-{
-	std::string currentDir;
-	for(const char c : path)
-	{
-		currentDir += c;
-		if(c == '/' && currentDir.size() > 1)
-		{
-			if(!Utils::directoryExists(currentDir))
-			{
-				if(mkdir(currentDir.c_str(), mode) != 0)
-					return false;
-			}
-		}
-	}
-	if(!Utils::directoryExists(currentDir))
-	{
-		if(mkdir(currentDir.c_str(), mode) != 0)
-			return false;
-	}
-	return true;
 }
 
 std::vector<std::string> Utils::split(const std::string &str, char delimiter)

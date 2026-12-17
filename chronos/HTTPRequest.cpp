@@ -15,13 +15,13 @@
 
 #include <algorithm>
 #include <cctype>
+#include <cerrno>
+#include <cstring>
 #include <ctime>
 #include <iostream>
 #include <string>
 #include <unordered_set>
 
-#include <errno.h>
-#include <string.h>
 #include <strings.h>
 
 #include <netinet/in.h>

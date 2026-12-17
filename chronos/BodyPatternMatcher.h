@@ -12,9 +12,8 @@
 #ifndef _BODYPATTERNMATCHER_H_
 #define _BODYPATTERNMATCHER_H_
 
-#include <stddef.h>
-#include <stdint.h>
-
+#include <cstddef>
+#include <cstdint>
 #include <string>
 #include <vector>
 

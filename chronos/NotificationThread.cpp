@@ -14,6 +14,7 @@
 #include <algorithm>
 #include <chrono>
 #include <cmath>
+#include <ctime>
 #include <functional>
 #include <iomanip>
 #include <iostream>
@@ -25,7 +26,6 @@
 #include <unordered_set>
 
 #include <stdlib.h>
-#include <time.h>
 
 #include <openssl/hmac.h>
 

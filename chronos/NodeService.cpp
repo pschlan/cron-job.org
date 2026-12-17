@@ -1103,7 +1103,7 @@ public:
 private:
     int64_t getExpiryCompareVal(time_t forTime) const
     {
-        struct tm t = { 0 };
+        struct tm t{};
         if(gmtime_r(&forTime, &t) == nullptr)
             throw std::runtime_error("gmtime_r returned nullptr");
         const int64_t expiryCompareVal = (t.tm_year + 1900) * 10000000000 + (t.tm_mon + 1) * 100000000 + t.tm_mday * 1000000 + t.tm_hour * 10000 + t.tm_min * 100;
@@ -1127,7 +1127,7 @@ private:
             return;
         }
 
-        struct tm startTime = { 0 };
+        struct tm startTime{};
         startTime.tm_year = year + 1900;
         startTime.tm_mon = minMonth;
         startTime.tm_mday = minDay;
@@ -1263,7 +1263,7 @@ private:
 
     struct tm timeStruct(const int offsetFromNow) const
     {
-        struct tm tmStruct = { 0 };
+        struct tm tmStruct{};
         time_t tmTime = time(nullptr) + offsetFromNow;
         if(gmtime_r(&tmTime, &tmStruct) == nullptr)
             throw std::runtime_error("gmtime_r returned nullptr");
