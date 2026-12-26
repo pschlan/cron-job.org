@@ -146,7 +146,8 @@
     "subscribe": "Abone Ol",
     "failedToSaveNewsletter": "Üzgünüz, şu anda tercihinizi kaydedemedik. Lütfen daha sonra tekrar deneyin.",
     "newsletterSaved": "Teşekkürler, bülten tercihiniz kaydedildi.",
-    "sustainingMembershipText": "{{serviceName}} hizmetini faydalı buluyor ve aynı zamanda özel üyelik ödüllerinden yararlanarak bizi desteklemek mi istiyorsunuz? Hemen Destekleyici Üye olun! Destekleyici Üyeliğiniz, altyapı maliyetlerini karşılamamıza yardımcı olur ve hizmetimizin güvenilir bir şekilde çalışmasını, reklamsız kalmasını ve sürekli geliştirilmesini sağlar.",
+    "sustainingMembershipText": "{{serviceName}} hizmetinin güvenilir, reklamsız ve sürekli gelişen kalmasına yardımcı olun. Teşekkür olarak destekleyici üyeler daha yüksek limitler alır.",
+    "sustainingMembershipFromPrice": "Yıllık {{amount}} EUR'dan başlayan fiyatlarla",
     "bounceWarning": {
       "title": "Size ulaşamadık...",
       "text": "Profilinizde belirtilen e-posta adresine bildirim göndermeye yönelik son girişimlerimiz başarısız oldu, bu nedenle şimdilik daha fazla bildirim göndermeye çalışmıyoruz. Lütfen e-posta adresinizin güncel olduğundan emin olun ve gerekirse değiştirin. Bildirimleri buradan yeniden etkinleştirebilirsiniz. E-postalarımızın sürekli olarak geri dönmesi durumunda bildirimleri tekrar devre dışı bırakabileceğimizi unutmayın.",

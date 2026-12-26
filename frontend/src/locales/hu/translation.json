@@ -146,7 +146,8 @@
     "subscribe": "Feliratkozás",
     "failedToSaveNewsletter": "Sajnáljuk, nem tudtuk menteni a döntését. Kérjük, próbálkozzon később.",
     "newsletterSaved": "Köszönjük, a hírlevél preferenciáját sikeresen mentettük.",
-    "sustainingMembershipText": "Hasznosnak találja a {{serviceName}} szolgáltatást, és szeretne támogatni minket, miközben exkluzív tagsági jutalmakból is részesülne? Most lépjen be Fenntartó Tagnak! A Fenntartó Tagságunk segít nekünk fedezni az infrastruktúrával kapcsolatos költségeket, és biztosítja, hogy a szolgáltatásunk megbízhatóan működjön és fejlődjön, hirdetésektől mentes maradjon.",
+    "sustainingMembershipText": "Segítsen, hogy a {{serviceName}} megbízható, reklámmentes és folyamatosan fejlődő maradjon. Köszönetképpen a fenntartó tagok magasabb limiteket kapnak.",
+    "sustainingMembershipFromPrice": "Évi {{amount}} EUR-tól",
     "bounceWarning": {
       "title": "Nem tudtuk elérni Önt...",
       "text": "Az utolsó kísérleteink, hogy értesítéseket küldjünk a profiljában megadott e-mail címre, meghiúsultak, ezért egyelőre nem próbálkozunk több értesítés küldésével. Kérjük, győződjön meg róla, hogy az e-mail címe naprakész, és szükség esetén változtassa meg. Itt újra engedélyezheti az értesítéseket is. Kérjük, vegye figyelembe, hogy ha az e-mailjeink folyamatosan visszapattannak, lehet, hogy újra letiltjuk őket.",

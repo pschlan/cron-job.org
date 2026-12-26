@@ -142,7 +142,8 @@
     "subscribe": "訂閱",
     "failedToSaveNewsletter": "很抱歉，我們此時無法儲存您的決定，請稍後再試。",
     "newsletterSaved": "謝謝，您的電子報偏好已儲存。",
-    "sustainingMembershipText": "您覺得 {{serviceName}} 有用並希望支持我們，同時從獨家會員獎勵中獲益嗎？現在就成為 Sustaining 會員吧！您的 Sustaining 會員資格幫助我們支付基礎設施成本並確保我們的服務能夠可靠地執行和擴展，且保持無廣告並不斷改進。",
+    "sustainingMembershipText": "協助 {{serviceName}} 維持穩定、無廣告並持續改進。作為感謝，Sustaining 會員可享有更高的使用上限。",
+    "sustainingMembershipFromPrice": "每年 {{amount}} 歐元起",
     "bounceWarning": {
       "title": "我們無法聯絡到您...",
       "text": "我們上次嘗試向您個人檔案中所設的電子郵件地址傳送通知失敗，因此我們暫時不再嘗試向您傳送任何通知。請確認您的電子郵件地址是否正確，並在必要時變更。您也可以在此重新啟用通知。請注意，若我們的電子郵件又被退回，我們可能會再次停用通知。",

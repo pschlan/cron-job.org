@@ -151,7 +151,8 @@
     "subscribe": "Berlangganan",
     "failedToSaveNewsletter": "Maaf, kami tidak dapat menyimpan keputusan Anda saat ini. Silakan coba lagi nanti.",
     "newsletterSaved": "Terima kasih, preferensi buletin Anda telah disimpan.",
-    "sustainingMembershipText": "Apakah Anda merasa {{serviceName}} bermanfaat dan ingin mendukung kami dan pada saat yang sama mendapat manfaat dari hadiah keanggotaan eksklusif? Jadilah Anggota Pendukung sekarang! Keanggotaan Pendukung Anda membantu kami menutupi biaya infrastruktur dan memastikan layanan kami dapat beroperasi dan berskala dengan andal, tetap bebas iklan, dan terus ditingkatkan.",
+    "sustainingMembershipText": "Bantu menjaga {{serviceName}} tetap andal, bebas iklan, dan terus ditingkatkan. Sebagai ucapan terima kasih, anggota pendukung mendapatkan batas yang lebih tinggi.",
+    "sustainingMembershipFromPrice": "Mulai {{amount}} EUR per tahun",
     "bounceWarning": {
       "title": "Kami tidak dapat menghubungi Anda...",
       "text": "Upaya terakhir kami untuk mengirim pemberitahuan ke alamat email yang ditentukan di profil Anda gagal, jadi kami menahan diri untuk tidak mencoba mengirim pemberitahuan lagi kepada Anda untuk saat ini. Pastikan alamat email Anda mutakhir dan ubah, jika perlu. Anda juga dapat mengaktifkan kembali pemberitahuan di sini. Harap dicatat bahwa kami mungkin akan menonaktifkannya lagi jika email kami terus terpental kembali.",

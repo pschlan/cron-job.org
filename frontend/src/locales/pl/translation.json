@@ -144,7 +144,8 @@
     "subscribe": "Subskrybuj",
     "failedToSaveNewsletter": "Przepraszamy, nie udało się zapisać Twojej decyzji w tym momencie. Proszę spróbuj ponownie później.",
     "newsletterSaved": "Dziękujemy, Twoje preferencje dotyczące biuletynu zostały zapisane.",
-    "sustainingMembershipText": "Czy uważasz, że {{serviceName}} jest przydatne i chcesz nas wesprzeć, jednocześnie korzystając z ekskluzywnych nagród członkowskich? Zostań Teraz Członkiem Wspierającym! Twoje członkostwo wspierające pomaga nam pokryć koszty infrastruktury i zapewnia, że nasza usługa może działać i skalować się niezawodnie, pozostając bez reklam i stale ulepszaną.",
+    "sustainingMembershipText": "Pomóż utrzymać {{serviceName}} niezawodnym, wolnym od reklam i stale rozwijanym. W podziękowaniu członkowie wspierający otrzymują wyższe limity.",
+    "sustainingMembershipFromPrice": "Od {{amount}} EUR rocznie",
     "bounceWarning": {
       "title": "Nie możemy się z Tobą skontaktować...",
       "text": "Nasze ostatnie próby wysłania powiadomień na adres e-mail podany w Twoim profilu nie powiodły się, więc powstrzymujemy się od dalszej próby wysyłania powiadomień do Ciebie na razie. Upewnij się, że Twój adres e-mail jest aktualny i zmień go, jeśli jest to konieczne. Możesz także ponownie włączyć powiadomienia tutaj. Zauważ, że możemy ponownie je wyłączyć, jeśli nasze wiadomości będą ciągle odbijane.",

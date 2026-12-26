@@ -143,7 +143,8 @@
     "subscribe": "S'abonner",
     "failedToSaveNewsletter": "Désolé, nous n'avons pas pu enregistrer votre décision pour le moment. Veuillez réessayer plus tard.",
     "newsletterSaved": "Merci, vos préférences en matière de bulletin d'information ont été enregistrées.",
-    "sustainingMembershipText": "Vous trouvez {{serviceName}} utile et souhaitez nous soutenir tout en bénéficiant de récompenses exclusives ? Devenez un supporter maintenant ! Votre adhésion de soutien nous aide à couvrir les coûts d'infrastructure et garantit que notre service peut fonctionner et évoluer de manière fiable, rester sans publicité et être constamment amélioré."
+    "sustainingMembershipText": "Aidez-nous à garder {{serviceName}} fiable, sans publicité et en constante amélioration. En remerciement, les supporters bénéficient de limites plus élevées.",
+    "sustainingMembershipFromPrice": "À partir de {{amount}} EUR par an"
   },
   "events": {
     "cronjobExecution": "Exécution du Cronjob : {{statusText}}",

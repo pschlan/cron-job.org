@@ -144,7 +144,8 @@
     "subscribe": "Iscriviti",
     "failedToSaveNewsletter": "Ci dispiace, ma al momento non riusciamo a salvare la tua preferenza. Riprova più tardi.",
     "newsletterSaved": "Grazie, le tue preferenze sulla newsletter sono state aggiornate.",
-    "sustainingMembershipText": "Trovi {{serviceName}} utile e vuoi supportarci e al tempo stesso beneficiare di riconoscimenti esclusivi?  Diventa un utente sostenitore ora! La tua adesione ci aiuta a coprire i costi dell'infrastruttura e assicura che i nostri servizi possano operare e scalare in modo affidabile, rimanere liberi da pubblicità e possano essere costantemente migliorati.",
+    "sustainingMembershipText": "Aiutaci a mantenere {{serviceName}} affidabile, senza pubblicità e in continuo miglioramento. Come ringraziamento, gli utenti sostenitori ottengono limiti più alti.",
+    "sustainingMembershipFromPrice": "Da {{amount}} EUR all'anno",
     "bounceWarning": {
       "title": "Non siamo riusciti a raggiungerti...",
       "text": "I nostri ultimi tentativi di inviare notifiche all'indirizzo e-mail specificato nel tuo profilo non sono riusciti, quindi per il momento ci asteniamo dal tentare di inviarti altre notifiche. Assicurati che il tuo indirizzo e-mail sia aggiornato e modificalo, se necessario. Puoi anche riattivare le notifiche qui. Tieni presente che potremmo disabilitarli nuovamente nel caso in cui le nostre e-mail continuino a tornare indietro.",

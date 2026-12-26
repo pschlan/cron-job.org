@@ -151,7 +151,8 @@
     "subscribe": "Suscribirse",
     "failedToSaveNewsletter": "Lo sentimos, no pudimos guardar tu decisión en este momento. Por favor, inténtalo de nuevo más tarde.",
     "newsletterSaved": "Gracias, tu preferencia del boletín ha sido guardada.",
-    "sustainingMembershipText": "¿Encuentras útil {{serviceName}} y quieres apoyarnos mientras obtienes beneficios exclusivos como miembro? ¡Conviértete en Miembro Mantenedor ahora! Tu Membresía Mantenedora nos ayuda a cubrir los costos de infraestructura y asegura que nuestro servicio pueda operar de manera confiable, mantenerse sin anuncios y mejorar constantemente.",
+    "sustainingMembershipText": "Ayuda a mantener {{serviceName}} fiable, sin anuncios y en mejora continua. Como agradecimiento, los miembros de apoyo obtienen límites más altos.",
+    "sustainingMembershipFromPrice": "Desde {{amount}} EUR al año",
     "bounceWarning": {
       "title": "No pudimos contactarte...",
       "text": "Nuestros últimos intentos de enviar notificaciones a la dirección de correo de tu perfil fallaron, por lo que por ahora no intentaremos enviar más notificaciones. Por favor, asegúrate de que tu correo esté actualizado y cámbialo si es necesario. También puedes reactivar las notificaciones aquí. Ten en cuenta que podríamos deshabilitarlas nuevamente si nuestros correos continúan rebotando.",

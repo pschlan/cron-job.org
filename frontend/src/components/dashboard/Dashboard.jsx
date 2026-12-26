@@ -1,5 +1,5 @@
 import React from 'react';
-import { Paper, makeStyles, Typography, Button, TableContainer, Grid, Box } from '@material-ui/core';
+import { Paper, makeStyles, Typography, Button, TableContainer, Grid, Box, Chip } from '@material-ui/core';
 import { useTranslation } from 'react-i18next';
 import Title from '../misc/Title';
 import Table from '../misc/Table';
@@ -30,6 +30,7 @@ import SubscribeDialog from '../settings/SubscribeDialog';
 import { Alert, AlertTitle } from '@material-ui/lab';
 import EmailIcon from '@material-ui/icons/Email';
 import SslCertExpiryIcon from '../misc/SslCertExpiryIcon';
+import useViewport from '../../hooks/useViewport';
 
 const useStyles = makeStyles((theme) => ({
   paper: {
@@ -40,6 +41,55 @@ const useStyles = makeStyles((theme) => ({
   },
   actionButton: {
     margin: theme.spacing(1)
+  },
+  membershipPaper: {
+    borderLeft: `4px solid ${theme.palette.primary.main}`,
+    overflow: 'hidden'
+  },
+  membershipInner: {
+    display: 'flex',
+    alignItems: 'center',
+    padding: theme.spacing(2),
+    gap: theme.spacing(2)
+  },
+  membershipContent: {
+    display: 'flex',
+    alignItems: 'flex-start',
+    flex: '1 1 auto',
+    minWidth: 0,
+    gap: theme.spacing(2)
+  },
+  membershipIcon: {
+    width: theme.spacing(5),
+    height: theme.spacing(5),
+    borderRadius: '50%',
+    display: 'flex',
+    alignItems: 'center',
+    justifyContent: 'center',
+    flexShrink: 0,
+    marginTop: theme.spacing(0.25),
+    color: theme.palette.primary.main,
+    backgroundColor: theme.palette.primary.main + '14'
+  },
+  membershipBody: {
+    flex: '1 1 auto',
+    minWidth: 0
+  },
+  membershipText: {
+    marginTop: theme.spacing(0.5),
+    marginBottom: theme.spacing(1.5)
+  },
+  membershipBenefits: {
+    display: 'flex',
+    flexWrap: 'wrap',
+    gap: theme.spacing(1),
+    marginBottom: theme.spacing(1)
+  },
+  membershipChip: {
+    backgroundColor: theme.palette.action.hover
+  },
+  membershipAction: {
+    flexShrink: 0
   }
 }));
 
@@ -120,6 +170,59 @@ function JobSummary({ job, icon }) {
 }
 
 const REFRESH_INTERVAL = 60000;
+
+function SustainingMembershipBox({ onOpen }) {
+  const classes = useStyles();
+  const { t } = useTranslation();
+  const { isMobile } = useViewport();
+  const yearlyAmounts = Config.sustainingMembership.amountsAYear || [];
+  const yearlyFrom = yearlyAmounts.length ? Math.min(...yearlyAmounts) : null;
+
+  const benefits = [
+    `${t('settings.subscribeDialog.maxJobTimeout')}: 5 ${t('units.long.min')}`,
+    `${t('settings.subscribeDialog.maxApiCallsPerDay')}: 5000`,
+    `${t('settings.subscribeDialog.maxNotificationChannels')}: 25`,
+    `${t('settings.subscribeDialog.maxStatusPages')}: 15 / 20`
+  ];
+
+  const actionButton = <Button
+    variant='contained'
+    color='primary'
+    fullWidth={isMobile}
+    startIcon={<LearnMoreIcon />}
+    onClick={onOpen}
+    style={{whiteSpace: 'nowrap'}}
+    >
+    {t('settings.becomeASustainingMember')}
+  </Button>;
+
+  return <Paper className={classes.membershipPaper}>
+    <Box className={classes.membershipInner} flexWrap={isMobile ? 'wrap' : 'nowrap'}>
+      <Box className={classes.membershipContent} width={isMobile ? '100%' : undefined}>
+        <Box className={classes.membershipIcon} aria-hidden='true'>
+          <LearnMoreIcon />
+        </Box>
+        <Box className={classes.membershipBody}>
+          <Typography variant='h6' color='primary'>
+            {t('settings.sustainingMembership')}
+          </Typography>
+          <Typography variant='body2' className={classes.membershipText}>
+            {t('dashboard.sustainingMembershipText', { serviceName: Config.productName })}
+          </Typography>
+          <Box className={classes.membershipBenefits}>
+            {benefits.map(label => <Chip key={label} size='small' label={label} className={classes.membershipChip} />)}
+          </Box>
+          {yearlyFrom !== null && <Typography variant='caption' color='textSecondary'>
+            {t('dashboard.sustainingMembershipFromPrice', { amount: yearlyFrom })}
+          </Typography>}
+        </Box>
+      </Box>
+      <Box className={classes.membershipAction} width={isMobile ? '100%' : undefined}>
+        {actionButton}
+      </Box>
+    </Box>
+  </Paper>;
+}
 
 export default function Dashboard() {
   const classes = useStyles();
@@ -321,6 +424,9 @@ export default function Dashboard() {
       <Grid item xs={6} sm={3}>
         {dashboardData && <NumberPanel number={dashboardData.failedJobs} error={dashboardData.failedJobs>0} label={t('dashboard.failedJobs')} />}
       </Grid>
+      {Config.sustainingMembership.box.enable && dashboardData && userProfile && (!userProfile.userSubscription || userProfile.userSubscription.status===SubscriptionStatus.INACTIVE || userProfile.userSubscription.status===SubscriptionStatus.CANCELLED) && (dashboardData.successfulJobs >= Config.sustainingMembership.box.successfulJobsThreshold) && <Grid item xs={12}>
+          <SustainingMembershipBox onOpen={() => setShowSubscribeDialog(true)} />
+        </Grid>}
       {dashboardData && dashboardData.newsletterSubscribe === 'undefined' && <Grid item xs={12}>
           <Paper>
             <Title>{t('dashboard.newsletterTitle', { serviceName: Config.productName })}</Title>
@@ -350,23 +456,6 @@ export default function Dashboard() {
                   </Button>
                 </Grid>
               </Grid>
-            </Box>
-          </Paper>
-        </Grid>}
-      {Config.sustainingMembership.box.enable && userProfile && (!userProfile.userSubscription || userProfile.userSubscription.status===SubscriptionStatus.INACTIVE || userProfile.userSubscription.status===SubscriptionStatus.CANCELLED) && (dashboardData.successfulJobs >= Config.sustainingMembership.box.successfulJobsThreshold) && <Grid item xs={12}>
-          <Paper>
-            <Title>{t('dashboard.likeService', { serviceName: Config.productName })}</Title>
-            <Box pl={2} pr={2} pt={1} pb={2}>
-              <p>{t('dashboard.sustainingMembershipText', { serviceName: Config.productName })}</p>
-              <Button
-                size='small'
-                variant='contained'
-                startIcon={<LearnMoreIcon />}
-                onClick={() => setShowSubscribeDialog(true)}
-                float='right'
-                >
-                {t('settings.learnMore')}
-              </Button>
             </Box>
           </Paper>
         </Grid>}

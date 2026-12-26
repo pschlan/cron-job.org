@@ -147,7 +147,8 @@
     "subscribe": "Tilmeld",
     "failedToSaveNewsletter": "Beklager, vi kunne ikke gemme din beslutning. Prøv igen senere.",
     "newsletterSaved": "Tak, din præference er gemt.",
-    "sustainingMembershipText": "Vil du støtte os og samtidig få eksklusive belønninger? Bliv støttemedlem nu! Din støtte hjælper med infrastruktur og sikrer, at tjenesten kan køre stabilt, forblive reklamefri og konstant forbedres.",
+    "sustainingMembershipText": "Hjælp med at holde {{serviceName}} stabil, reklamefri og i løbende udvikling. Som tak får støttemedlemmer højere grænser.",
+    "sustainingMembershipFromPrice": "Fra {{amount}} EUR om året",
     "bounceWarning": {
       "title": "Vi kunne ikke nå dig…",
       "text": "Vores seneste forsøg på at sende notifikationer til den anførte e-mailadresse mislykkedes, så vi stopper midlertidigt. Tjek, at din e-mailadresse er opdateret, eller genaktiver notifikationer her. Bemærk, at vi kan slå dem fra igen, hvis e-mails bliver blokeret.",

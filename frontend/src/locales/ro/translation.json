@@ -144,7 +144,8 @@
     "subscribe": "Abonează-te",
     "failedToSaveNewsletter": "Ne pare rău, nu ți-am putut salva decizia în acest moment. Te rugăm să încerci din nou mai târziu.",
     "newsletterSaved": "Îți mulțumim, preferința ta pentru buletinul de știri a fost salvată.",
-    "sustainingMembershipText": "Consideri util {{serviceName}} și vrei să ne susții și, în același timp, să beneficiezi de recompense exclusive de membru? Devino membru susținător acum! Calitatea ta de membru susținător ne ajută să acoperim costurile de infrastructură și ne asigură că serviciul nostru poate funcționa și se poate scala în mod fiabil, rămâne fără anunțuri și este îmbunătățit în mod constant.",
+    "sustainingMembershipText": "Ajută-ne să păstrăm {{serviceName}} fiabil, fără reclame și în continuă îmbunătățire. Ca mulțumire, membrii susținători beneficiază de limite mai mari.",
+    "sustainingMembershipFromPrice": "De la {{amount}} EUR pe an",
     "bounceWarning": {
       "title": "Nu am putut ajunge la tine...",
       "text": "Ultimele noastre încercări de a trimite notificări la adresa de email specificată în profilul tău au eșuat, așa că ne abținem să încercăm să-ți trimitem alte notificări pentru moment. Asigură-te că adresa ta de email este actualizată și modific-o, dacă este necesar. De asemenea, poți reactiva notificările aici. Te rugăm să reții că le putem dezactiva din nou în cazul în care emailurile noastre continuă să revină.",
