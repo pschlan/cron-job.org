@@ -508,7 +508,16 @@
       "subscribeNow": "Abonează-te acum",
       "orderNow": "Finalizează comanda",
       "orderText": "Îți mulțumim că ne susții! Acum poți alege suma pe care vrei să o plătești pe lună și poți trece la finalizarea comenzii.",
-      "acceptRefundPolicy": "Sunt de acord cu Politica de rambursare"
+      "acceptRefundPolicy": "Sunt de acord cu Politica de rambursare",
+      "intro": "{{serviceName}} rămâne gratuit. Calitatea de membru susținător este voluntară și ajută la funcționarea serviciului. Ca mulțumire, membrii beneficiază de limite mai mari.",
+      "freePlan": "Gratuit",
+      "optional": "Opțional",
+      "freeRemains": "Poți continua să folosești planul gratuit cu limitele de mai sus.",
+      "chooseAmount": "Alege o contribuție",
+      "chooseAmountHint": "Alege suma care ți se potrivește. Poți anula oricând.",
+      "monthly": "Lunar",
+      "yearly": "Anual",
+      "continue": "Continuă spre plată"
     },
     "orderFailed": "Nu s-a putut încărca portalul de plată. Te rugăm să încerci din nou mai târziu sau să contactezi echipa noastră de asistență.",
     "manageSubscription": "Gestionează abonamente",

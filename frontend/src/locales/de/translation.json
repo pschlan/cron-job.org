@@ -605,7 +605,16 @@
       "subscribeNow": "Jetzt Fördermitglied werden",
       "orderNow": "Jetzt bestellen",
       "orderText": "Vielen Dank für Ihre Unterstützung! Sie können nun Ihren Unterstützungsbeitrag wählen und die Buchung abschließen.",
-      "acceptRefundPolicy": "Ich akzeptiere die Widerrufsbelehrung"
+      "acceptRefundPolicy": "Ich akzeptiere die Widerrufsbelehrung",
+      "intro": "{{serviceName}} bleibt kostenlos nutzbar. Eine Fördermitgliedschaft ist freiwillig und hilft, den Dienst zu betreiben. Als Dankeschön erhalten Fördermitglieder höhere Limits.",
+      "freePlan": "Kostenlos",
+      "optional": "Freiwillig",
+      "freeRemains": "Sie können den kostenlosen Plan mit den oben genannten Limits weiter nutzen.",
+      "chooseAmount": "Beitrag wählen",
+      "chooseAmountHint": "Wählen Sie den Betrag, der für Sie passt. Eine Kündigung ist jederzeit möglich.",
+      "monthly": "Monatlich",
+      "yearly": "Jährlich",
+      "continue": "Weiter zur Buchung"
     },
     "mfa": {
       "devices": "Geräte für Multi-Faktor-Authentifizierung",

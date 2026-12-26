@@ -507,7 +507,16 @@
       "subscribeNow": "Assine agora",
       "orderNow": "Fazer o checkout",
       "orderText": "Obrigado por nos apoiar! Agora você pode escolher o valor que gostaria de pagar por mês e prosseguir para o checkout.",
-      "acceptRefundPolicy": "Eu concordo com a Política de Reembolso"
+      "acceptRefundPolicy": "Eu concordo com a Política de Reembolso",
+      "intro": "{{serviceName}} continua gratuito. A associação de apoio é voluntária e ajuda a manter o serviço. Como agradecimento, os membros recebem limites maiores.",
+      "freePlan": "Gratuito",
+      "optional": "Opcional",
+      "freeRemains": "Você pode continuar usando o plano gratuito com os limites acima.",
+      "chooseAmount": "Escolha uma contribuição",
+      "chooseAmountHint": "Escolha o valor que fizer sentido para você. Você pode cancelar a qualquer momento.",
+      "monthly": "Mensal",
+      "yearly": "Anual",
+      "continue": "Fazer o checkout"
     },
     "orderFailed": "Falha ao carregar o portal de checkout. Tente novamente mais tarde ou entre em contato com nossa equipe de suporte.",
     "manageSubscription": "Gerenciar assinatura",

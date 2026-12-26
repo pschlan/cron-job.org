@@ -471,7 +471,16 @@
       "subscribeNow": "S'abonner maintenant",
       "orderNow": "Passez la commande",
       "orderText": "Merci de nous soutenir ! Vous pouvez maintenant choisir le montant que vous souhaitez payer par mois et passer la commande.",
-      "acceptRefundPolicy": "J'accepte la politique de remboursement"
+      "acceptRefundPolicy": "J'accepte la politique de remboursement",
+      "intro": "{{serviceName}} reste gratuit. L'adhésion de soutien est volontaire et aide à faire fonctionner le service. En remerciement, les membres bénéficient de limites plus élevées.",
+      "freePlan": "Gratuit",
+      "optional": "Facultatif",
+      "freeRemains": "Vous pouvez continuer à utiliser l'offre gratuite avec les limites ci-dessus.",
+      "chooseAmount": "Choisir une contribution",
+      "chooseAmountHint": "Choisissez le montant qui vous convient. Vous pouvez résilier à tout moment.",
+      "monthly": "Mensuel",
+      "yearly": "Annuel",
+      "continue": "Continuer vers le paiement"
     },
     "orderFailed": "Impossible de charger le portail de paiement. Veuillez réessayer plus tard ou contacter notre équipe d'assistance.",
     "manageSubscription": "Gérer l'abonnement",

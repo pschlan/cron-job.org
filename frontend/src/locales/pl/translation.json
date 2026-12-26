@@ -508,7 +508,16 @@
       "subscribeNow": "Subskrybuj teraz",
       "orderNow": "Przejdź do kasy",
       "orderText": "Dziękujemy za wsparcie! Teraz możesz wybrać kwotę, którą chcesz płacić miesięcznie i przejść do kasy.",
-      "acceptRefundPolicy": "Akceptuję Politykę zwrotów"
+      "acceptRefundPolicy": "Akceptuję Politykę zwrotów",
+      "intro": "{{serviceName}} pozostaje bezpłatny. Członkostwo wspierające jest dobrowolne i pomaga utrzymać działanie usługi. W podziękowaniu członkowie otrzymują wyższe limity.",
+      "freePlan": "Bezpłatnie",
+      "optional": "Dobrowolnie",
+      "freeRemains": "Możesz nadal korzystać z bezpłatnego planu z limitami podanymi powyżej.",
+      "chooseAmount": "Wybierz kwotę wsparcia",
+      "chooseAmountHint": "Wybierz kwotę, która Ci odpowiada. Możesz zrezygnować w dowolnym momencie.",
+      "monthly": "Miesięcznie",
+      "yearly": "Rocznie",
+      "continue": "Przejdź do kasy"
     },
     "orderFailed": "Nie udało się załadować portalu kasowego. Spróbuj ponownie później lub skontaktuj się z naszym zespołem pomocy.",
     "manageSubscription": "Zarządzaj subskrypcją",

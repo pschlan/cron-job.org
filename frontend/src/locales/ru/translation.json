@@ -468,7 +468,16 @@
       "subscribeNow": "Subscribe now",
       "orderNow": "Proceed to checkout",
       "orderText": "Thanks for supporting us! You can now chose the amount you would like to pay per month and proceed to checkout.",
-      "acceptRefundPolicy": "I agree to the Refund Policy"
+      "acceptRefundPolicy": "I agree to the Refund Policy",
+      "intro": "{{serviceName}} остаётся бесплатным. Поддержка проекта добровольна и помогает сервису работать. В благодарность участники получают более высокие лимиты.",
+      "freePlan": "Бесплатно",
+      "optional": "По желанию",
+      "freeRemains": "Вы можете продолжать пользоваться бесплатным планом с указанными выше лимитами.",
+      "chooseAmount": "Выберите сумму поддержки",
+      "chooseAmountHint": "Выберите подходящую сумму. Отменить можно в любой момент.",
+      "monthly": "Ежемесячно",
+      "yearly": "Ежегодно",
+      "continue": "Перейти к оплате"
     },
     "orderFailed": "Не удалось загрузить портал оплаты. Повторите попытку позже или свяжитесь с нашей службой поддержки.",
     "manageSubscription": "Управление подпиской",

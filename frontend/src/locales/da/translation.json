@@ -516,7 +516,16 @@
       "subscribeNow": "Abonnér nu",
       "orderNow": "Gå til checkout",
       "orderText": "Tak for din støtte! Vælg beløb og fortsæt til checkout.",
-      "acceptRefundPolicy": "Jeg accepterer refunderingspolitikken"
+      "acceptRefundPolicy": "Jeg accepterer refunderingspolitikken",
+      "intro": "{{serviceName}} forbliver gratis at bruge. Et støttemedlemskab er frivilligt og hjælper med at holde tjenesten kørende. Som tak får medlemmer højere grænser.",
+      "freePlan": "Gratis",
+      "optional": "Valgfrit",
+      "freeRemains": "Du kan fortsætte med at bruge den gratis plan med grænserne ovenfor.",
+      "chooseAmount": "Vælg et bidrag",
+      "chooseAmountHint": "Vælg det beløb, der passer dig. Du kan opsige når som helst.",
+      "monthly": "Månedligt",
+      "yearly": "Årligt",
+      "continue": "Gå til checkout"
     },
     "orderFailed": "Kunne ikke indlæse checkout. Prøv igen senere eller kontakt support.",
     "manageSubscription": "Administrer abonnement",

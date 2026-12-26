@@ -511,7 +511,16 @@
       "subscribeNow": "Şimdi abone ol",
       "orderNow": "Ödeme yap",
       "orderText": "Bizi desteklediğiniz için teşekkürler! Şimdi aylık ödemek istediğiniz miktarı seçebilir ve ödeme işlemini tamamlayabilirsiniz.",
-      "acceptRefundPolicy": "İade Politikası'nı kabul ediyorum"
+      "acceptRefundPolicy": "İade Politikası'nı kabul ediyorum",
+      "intro": "{{serviceName}} ücretsiz kullanılmaya devam eder. Destekleyici üyelik gönüllüdür ve hizmetin sürmesine yardımcı olur. Teşekkür olarak üyeler daha yüksek limitler alır.",
+      "freePlan": "Ücretsiz",
+      "optional": "İsteğe bağlı",
+      "freeRemains": "Yukarıdaki limitlerle ücretsiz planı kullanmaya devam edebilirsiniz.",
+      "chooseAmount": "Katkı seçin",
+      "chooseAmountHint": "Size uygun tutarı seçin. İstediğiniz zaman iptal edebilirsiniz.",
+      "monthly": "Aylık",
+      "yearly": "Yıllık",
+      "continue": "Ödemeye devam et"
     },
     "orderFailed": "Ödeme portalı yüklenemedi. Lütfen daha sonra tekrar deneyin veya destek ekibimizle iletişime geçin.",
     "manageSubscription": "Aboneliği yönet",

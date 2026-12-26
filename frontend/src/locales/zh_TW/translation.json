@@ -503,7 +503,16 @@
       "subscribeNow": "立即訂閱",
       "orderNow": "繼續結帳",
       "orderText": "感謝您對我們的支持！您現在可以選擇您希望每月支付的金額並繼續結帳。",
-      "acceptRefundPolicy": "我同意退款政策"
+      "acceptRefundPolicy": "我同意退款政策",
+      "intro": "{{serviceName}} 仍可免費使用。Sustaining 會員為自願性質，用於協助維持服務運作。作為感謝，會員可享有更高的使用上限。",
+      "freePlan": "免費",
+      "optional": "自願",
+      "freeRemains": "您可以繼續使用免費方案，並沿用上方列出的上限。",
+      "chooseAmount": "選擇贊助金額",
+      "chooseAmountHint": "選擇您覺得合適的金額。您可以隨時取消。",
+      "monthly": "每月",
+      "yearly": "每年",
+      "continue": "繼續結帳"
     },
     "orderFailed": "無法載入結帳入口，請稍後重試或聯繫我們的支援團隊。",
     "manageSubscription": "管理訂閱",

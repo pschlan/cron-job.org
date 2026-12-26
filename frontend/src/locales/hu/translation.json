@@ -511,7 +511,16 @@
       "subscribeNow": "Feliratkozás most",
       "orderNow": "Fizetés folytatása",
       "orderText": "Köszönjük a támogatását! Most már kiválaszthatja, hogy mekkora összeget szeretne havonta fizetni, és folytathatja a pénztári folyamatot.",
-      "acceptRefundPolicy": "Elfogadom a Visszatérítési Szabályzatot"
+      "acceptRefundPolicy": "Elfogadom a Visszatérítési Szabályzatot",
+      "intro": "A {{serviceName}} továbbra is ingyenesen használható. A fenntartó tagság önkéntes, és segít a szolgáltatás működtetésében. Köszönetképpen a tagok magasabb limiteket kapnak.",
+      "freePlan": "Ingyenes",
+      "optional": "Önkéntes",
+      "freeRemains": "Az ingyenes csomagot a fenti limitekkel továbbra is használhatja.",
+      "chooseAmount": "Válasszon hozzájárulást",
+      "chooseAmountHint": "Válassza ki az Önnek megfelelő összeget. Bármikor lemondhatja.",
+      "monthly": "Havi",
+      "yearly": "Éves",
+      "continue": "Tovább a fizetéshez"
     },
     "orderFailed": "Nem sikerült betölteni a pénztári portált. Kérjük, próbálkozzon később, vagy lépjen kapcsolatba az ügyfélszolgálatunkkal.",
     "manageSubscription": "Előfizetés kezelése",

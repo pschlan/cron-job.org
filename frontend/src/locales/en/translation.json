@@ -601,7 +601,16 @@
       "subscribeNow": "Subscribe now",
       "orderNow": "Proceed to checkout",
       "orderText": "Thanks for supporting us! You can now choose the amount you would like to pay per month and proceed to checkout.",
-      "acceptRefundPolicy": "I agree to the Refund Policy"
+      "acceptRefundPolicy": "I agree to the Refund Policy",
+      "intro": "{{serviceName}} remains free to use. A sustaining membership is voluntary and helps keep the service running. As a thank-you, members get higher limits.",
+      "freePlan": "Free",
+      "optional": "Optional",
+      "freeRemains": "You can keep using the free plan with the limits above.",
+      "chooseAmount": "Choose a contribution",
+      "chooseAmountHint": "Pick the amount that feels right. You can cancel at any time.",
+      "monthly": "Monthly",
+      "yearly": "Yearly",
+      "continue": "Continue to checkout"
     },
     "orderFailed": "Failed to load checkout portal. Please try again later or contact our support team.",
     "manageSubscription": "Manage subscription",

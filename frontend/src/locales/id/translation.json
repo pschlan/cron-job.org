@@ -539,7 +539,16 @@
       "subscribeNow": "Berlangganan sekarang",
       "orderNow": "Lanjutkan ke checkout",
       "orderText": "Terima kasih telah mendukung kami! Anda sekarang dapat memilih jumlah yang ingin Anda bayar per bulan dan melanjutkan ke checkout.",
-      "acceptRefundPolicy": "Saya setuju dengan Kebijakan Refund Policy"
+      "acceptRefundPolicy": "Saya setuju dengan Kebijakan Refund Policy",
+      "intro": "{{serviceName}} tetap gratis digunakan. Keanggotaan pendukung bersifat sukarela dan membantu menjaga layanan tetap berjalan. Sebagai ucapan terima kasih, anggota mendapatkan batas yang lebih tinggi.",
+      "freePlan": "Gratis",
+      "optional": "Opsional",
+      "freeRemains": "Anda dapat terus menggunakan paket gratis dengan batas di atas.",
+      "chooseAmount": "Pilih kontribusi",
+      "chooseAmountHint": "Pilih jumlah yang sesuai. Anda dapat membatalkan kapan saja.",
+      "monthly": "Bulanan",
+      "yearly": "Tahunan",
+      "continue": "Lanjutkan ke checkout"
     },
     "orderFailed": "Gagal memuat portal checkout. Silakan coba lagi nanti atau hubungi tim dukungan kami.",
     "manageSubscription": "Kelola langganan",
