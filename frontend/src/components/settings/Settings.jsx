@@ -1,6 +1,5 @@
 import React, { useEffect, useState } from 'react';
 import { Box, Button, ButtonGroup, CircularProgress, Grid, InputLabel, LinearProgress, makeStyles, MenuItem, Paper, Select, Switch, TableContainer, Tooltip, Typography } from '@material-ui/core';
-import { grey } from '@material-ui/core/colors';
 import { useTranslation } from 'react-i18next';
 import { getAPIKeys, getMFADevices, getNotificationChannels, getSubscriptionLink, getUserProfile, reenableUserNotifications, setNotificationChannelEnabled, updateUserProfile } from '../../utils/API';
 import useTimezones from '../../hooks/useTimezones';
@@ -61,7 +60,7 @@ const useStyles = makeStyles(theme => ({
     }
   },
   timezoneNote: {
-    color: grey[600]
+    color: theme.palette.text.secondary
   },
   signupDate: {
     paddingTop: theme.spacing(0.5)

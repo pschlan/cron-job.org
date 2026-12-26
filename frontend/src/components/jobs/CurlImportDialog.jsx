@@ -12,7 +12,7 @@ import { RequestMethod } from '../../utils/Constants';
 
 const useStyles = makeStyles(() => ({
   code: {
-    fontFamily: '"Roboto Mono", courier',
+    fontFamily: 'ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace',
   },
 }));
 

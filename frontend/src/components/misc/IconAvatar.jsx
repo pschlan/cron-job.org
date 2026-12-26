@@ -5,16 +5,16 @@ import clsx from 'clsx';
 
 const useIconStyles = makeStyles((theme) => ({
   orange: {
-    color: theme.palette.getContrastText(orange[800]),
-    backgroundColor: orange[800]
+    color: theme.palette.getContrastText(orange[700]),
+    backgroundColor: orange[700]
   },
   green: {
-    color: theme.palette.getContrastText(green[800]),
-    backgroundColor: green[800]
+    color: theme.palette.getContrastText(green[700]),
+    backgroundColor: green[700]
   },
   blue: {
-    color: theme.palette.getContrastText(blue[800]),
-    backgroundColor: blue[800]
+    color: theme.palette.getContrastText(blue[700]),
+    backgroundColor: blue[700]
   },
   avatar: {
     width: theme.spacing(3),

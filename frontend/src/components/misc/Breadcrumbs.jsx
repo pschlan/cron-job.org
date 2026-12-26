@@ -4,7 +4,9 @@ import { Link as RouterLink } from 'react-router-dom';
 
 const useStyles = makeStyles((theme) => ({
   breadcrumbs: {
-    marginBottom: theme.spacing(2)
+    marginBottom: theme.spacing(1.5),
+    color: theme.palette.text.secondary,
+    fontSize: '0.875rem'
   }
 }));
 

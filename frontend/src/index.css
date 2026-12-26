@@ -1,0 +1,9 @@
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  font-family: "Source Sans 3", "Source Sans Pro", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}

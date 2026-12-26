@@ -246,6 +246,197 @@ function getSelectedId(loc) {
   return item;
 }
 
+const FONT_FAMILY = '"Source Sans 3", "Source Sans Pro", "Segoe UI", "Helvetica Neue", Arial, sans-serif';
+
+function createAppTheme(darkModePreferred) {
+  const divider = darkModePreferred ? 'rgba(255, 255, 255, 0.12)' : 'rgba(60, 48, 42, 0.12)';
+  const paper = darkModePreferred ? '#242220' : '#ffffff';
+  const backgroundDefault = darkModePreferred ? '#1b1918' : '#f4f2ef';
+  const selectedNav = darkModePreferred ? 'rgba(227, 88, 53, 0.18)' : 'rgba(195, 61, 27, 0.10)';
+  const overlayBorder = `1px solid ${divider}`;
+  const popoverShadow = darkModePreferred
+    ? '0 4px 16px rgba(0, 0, 0, 0.42)'
+    : '0 4px 14px rgba(32, 28, 26, 0.10), 0 1px 2px rgba(32, 28, 26, 0.06)';
+  const dialogShadow = darkModePreferred
+    ? '0 12px 32px rgba(0, 0, 0, 0.52)'
+    : '0 10px 28px rgba(32, 28, 26, 0.14), 0 2px 6px rgba(32, 28, 26, 0.06)';
+
+  return createTheme({
+    palette: {
+      type: darkModePreferred ? 'dark' : 'light',
+      primary: {
+        main: darkModePreferred ? '#e35835' : '#c33d1b',
+        light: '#fc6e46',
+        dark: '#8b0000'
+      },
+      secondary: {
+        main: '#ed7b16',
+        light: '#ffab4b',
+        dark: '#b44d00'
+      },
+      background: {
+        default: backgroundDefault,
+        paper
+      },
+      divider,
+      text: darkModePreferred ? {
+        primary: 'rgba(255, 255, 255, 0.92)',
+        secondary: 'rgba(255, 255, 255, 0.64)'
+      } : {
+        primary: 'rgba(32, 28, 26, 0.92)',
+        secondary: 'rgba(32, 28, 26, 0.62)'
+      }
+    },
+    typography: {
+      fontFamily: FONT_FAMILY,
+      h4: {
+        fontWeight: 600,
+        fontSize: '1.625rem',
+        letterSpacing: '-0.01em'
+      },
+      h5: {
+        fontWeight: 600
+      },
+      h6: {
+        fontWeight: 600,
+        fontSize: '1.05rem'
+      },
+      button: {
+        textTransform: 'none',
+        fontWeight: 600
+      }
+    },
+    shape: {
+      borderRadius: 6
+    },
+    props: {
+      MuiButton: {
+        disableElevation: true
+      },
+      MuiButtonGroup: {
+        disableElevation: true
+      },
+      MuiAppBar: {
+        elevation: 0
+      }
+    },
+    overrides: {
+      MuiCssBaseline: {
+        '@global': {
+          body: {
+            backgroundColor: backgroundDefault
+          }
+        }
+      },
+      MuiPaper: {
+        rounded: {
+          borderRadius: 6
+        },
+        elevation1: {
+          boxShadow: 'none',
+          border: `1px solid ${divider}`
+        },
+        elevation8: {
+          boxShadow: popoverShadow,
+          border: overlayBorder
+        },
+        elevation24: {
+          boxShadow: dialogShadow,
+          border: overlayBorder
+        }
+      },
+      MuiButton: {
+        root: {
+          borderRadius: 6,
+          textTransform: 'none',
+          fontWeight: 600
+        },
+        contained: {
+          boxShadow: 'none',
+          '&:hover': {
+            boxShadow: 'none'
+          },
+          '&:not($containedPrimary):not($containedSecondary):not($disabled)': darkModePreferred ? {
+            color: 'rgba(255, 255, 255, 0.92)',
+            backgroundColor: '#3d3936',
+            '&:hover': {
+              backgroundColor: '#4a4541'
+            }
+          } : {
+            color: 'rgba(0, 0, 0, 0.87)',
+            backgroundColor: '#e0e0e0',
+            '&:hover': {
+              backgroundColor: '#d5d5d5'
+            }
+          }
+        }
+      },
+      MuiButtonGroup: {
+        contained: {
+          boxShadow: 'none'
+        },
+        groupedContainedHorizontal: {
+          '&:not(:last-child):not($groupedContainedPrimary):not($groupedContainedSecondary)': {
+            borderRight: darkModePreferred ? `1px solid ${divider}` : '1px solid #bdbdbd'
+          }
+        },
+        groupedContainedVertical: {
+          '&:not(:last-child):not($groupedContainedPrimary):not($groupedContainedSecondary)': {
+            borderBottom: darkModePreferred ? `1px solid ${divider}` : '1px solid #bdbdbd'
+          }
+        }
+      },
+      MuiOutlinedInput: {
+        root: {
+          borderRadius: 6
+        }
+      },
+      MuiDialog: {
+        paper: {
+          borderRadius: 6,
+          border: overlayBorder,
+          boxShadow: dialogShadow
+        }
+      },
+      MuiPopover: {
+        paper: {
+          border: overlayBorder,
+          boxShadow: popoverShadow
+        }
+      },
+      MuiMenu: {
+        paper: {
+          border: overlayBorder,
+          boxShadow: popoverShadow
+        }
+      },
+      MuiTableCell: {
+        head: {
+          fontWeight: 600,
+          color: darkModePreferred ? 'rgba(255, 255, 255, 0.64)' : 'rgba(32, 28, 26, 0.62)'
+        }
+      },
+      MuiListItem: {
+        root: {
+          '&$selected, &$selected:hover': {
+            backgroundColor: selectedNav
+          }
+        }
+      },
+      MuiChip: {
+        root: {
+          borderRadius: 6
+        }
+      },
+      MuiAppBar: {
+        root: {
+          boxShadow: 'none'
+        }
+      }
+    }
+  });
+}
+
 function App() {
   const location = useLocation();
   const { t } = useTranslation();
@@ -266,21 +457,7 @@ function App() {
 
   const darkModePreferred = useMediaQuery('(prefers-color-scheme: dark)');
 
-  const theme = useMemo(() => createTheme({
-    palette: {
-      type: darkModePreferred ? 'dark' : 'light',
-      primary: {
-        main: darkModePreferred ? '#e35835' : '#c33d1b',
-        light: '#fc6e46',
-        dark: '#8b0000'
-      },
-      secondary: {
-        main: '#ed7b16',
-        light: '#ffab4b',
-        dark: '#b44d00'
-      }
-    }
-  }), [darkModePreferred]);
+  const theme = useMemo(() => createAppTheme(darkModePreferred), [darkModePreferred]);
 
   return (
     <ThemeProvider theme={theme}>
