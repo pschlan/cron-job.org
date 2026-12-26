@@ -17,7 +17,7 @@ const useStyles = makeStyles(themes => ({
     marginTop: themes.spacing(1)
   },
   submit: {
-    margin: themes.spacing(3, 0, 2)
+    margin: themes.spacing(2, 0, 2)
   },
   error: {
     margin: themes.spacing(2, 0)
@@ -225,14 +225,6 @@ export default function Signup() {
               patternErrorText={t('settings.invalidPassword')} />
           </Grid>
         </Grid>
-        {Config.turnstileSiteKey !== null && <Turnstile
-          sitekey={Config.turnstileSiteKey}
-          theme="auto"
-          appearance="interaction-only"
-          onLoad={handleTurnstileLoad}
-          onVerify={handleTurnstileVerify}
-          onError={handleTurnstileError}
-          />}
         {(password1.length > 0 && password2.length > 0 && password1 !== password2) &&
           <Alert severity='error'>
             <AlertTitle>{t('common.error')}</AlertTitle>
@@ -252,6 +244,15 @@ export default function Signup() {
           checked={acceptPrivacy}
           required
           />
+        {Config.turnstileSiteKey !== null && <Box mt={1}><Turnstile
+          sitekey={Config.turnstileSiteKey}
+          theme="auto"
+          appearance="always"
+          size="flexible"
+          onLoad={handleTurnstileLoad}
+          onVerify={handleTurnstileVerify}
+          onError={handleTurnstileError}
+          /></Box>}
         <Button
           type="submit"
           fullWidth
