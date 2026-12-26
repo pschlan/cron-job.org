@@ -2,6 +2,7 @@
   "paddleLocale": "pt-BR",
   "landingLocale": "en",
   "common": {
+    "help": "Ajuda",
     "menu": "Menu",
     "contact": "Contato",
     "followontwitter": "Twitter",
@@ -38,7 +39,7 @@
     "moreThan": "mais do que {{to}}",
     "nextPage": "Próxima página",
     "previousPage": "Página anterior",
-    "checkInput": "Please check your input in this field.",
+    "checkInput": "Verifique o que você digitou neste campo.",
     "note": "Nota",
     "error": "Erro",
     "success": "Sucesso",
@@ -80,12 +81,19 @@
     "disable": "Desabilitar",
     "massActionSucceeded": "A ação foi executada com sucesso.",
     "massActionFailed": "Falha ao executar a ação. Por favor, tente novamente mais tarde.",
-    "sustainingMemberThanks": "You're a Sustaining Member - thanks so much for supporting us and keeping this project alive!",
+    "sustainingMemberThanks": "Você é um membro sustentador. Muito obrigado por nos apoiar e manter este projeto vivo!",
     "export": "Exportar",
     "confirmMassDeleteTitle": "Deletar item selecionado",
     "confirmMassDeleteTitle_plural": "Deletar {{count}} itens selecionados",
     "confirmMassDeleteText": "Você realmente deseja excluir o item selecionado?",
-    "confirmMassDeleteText_plural": "Você realmente deseja excluir os {{count}} itens selecionados?"
+    "confirmMassDeleteText_plural": "Você realmente deseja excluir os {{count}} itens selecionados?",
+    "selectAll": "Selecionar tudo",
+    "deselectAll": "Desmarcar tudo",
+    "requestDeniedForSecurityReasons": "Desculpe, não foi possível processar sua solicitação. Um possível motivo é um job malformado. Em caso de dúvida, entre em contato com nossa equipe de suporte.",
+    "clipboardCopySuccess": "Copiado para a área de transferência com sucesso.",
+    "clipboardCopyFailed": "Desculpe, não foi possível copiar os dados para a área de transferência.",
+    "copyToClipboard": "Copiar para a área de transferência",
+    "oops": "Ops..."
   },
   "login": {
     "emailAddress": "Endereço de email",
@@ -135,6 +143,13 @@
     "disabledJobs": "Cronjobs desabilitados",
     "successfulJobs": "Cronjobs bem-sucedidos",
     "failedJobs": "Cronjobs com falha",
+    "nextRuns": "Próximas execuções",
+    "noUpcoming": "Nenhuma execução futura.",
+    "expiringCerts": "Certificados prestes a expirar",
+    "noExpiringCerts": "Nenhum certificado expira nos próximos 14 dias.",
+    "certExpiryDate": "Expira em",
+    "failedJobsList": "Cronjobs com falha",
+    "noFailedJobs": "Nenhum cronjob com falha.",
     "likeService": "Você acha {{serviceName}} útil?",
     "donateText": "Sua doação nos ajuda a manter o {{serviceName}} gratuito e livre de anúncios. {{serviceName}} é um projeto sem fins lucrativos e todas as doações serão usadas para despesas de desenvolvimento e servidor. Obrigado pelo seu apoio!",
     "newsletterTitle": "{{serviceName}} Newsletter",
@@ -182,6 +197,7 @@
     }
   },
   "jobs": {
+    "allJobs": "Todos",
     "nojobs": "Nenhum job encontrado.",
     "titleurl": "Título, URL",
     "lastExecution": "Última execução",
@@ -195,6 +211,11 @@
     "scheduled": "Agendado",
     "jitter": "Jitter",
     "duration": "Duração",
+    "jsonNote": {
+      "title": "Enviando dados JSON?",
+      "text": "Na maioria dos casos, é necessário um cabeçalho Content-Type adequado para que isso funcione corretamente.",
+      "setContentType": "Adicionar cabeçalho Content-Type agora"
+    },
     "statuses": {
       "OK": "Bem-sucedido",
       "UNKNOWN": "Desconhecido",
@@ -207,6 +228,34 @@
       "FAILED_INTERNAL": "Falha (erro interno)",
       "FAILED_OTHERS": "Falha",
       "FAILED_CHALLENGEPAGE": "Falha (página de verificação)"
+    },
+    "statusExplanations": {
+      "modes": {
+        "FAILED_HTTPERROR": "O servidor respondeu com um erro HTTP. Abra os detalhes da execução para ver o código de status exato e o que ele significa.",
+        "FAILED_DNS": "Não foi possível resolver o nome do host da URL. Verifique se o domínio está escrito corretamente e se ainda existe.",
+        "FAILED_CONNECT": "Não foi possível estabelecer uma conexão com o servidor. O servidor pode estar fora do ar ou um firewall pode estar bloqueando as solicitações dos nossos servidores.",
+        "FAILED_TIMEOUT": "O servidor não respondeu por completo dentro do tempo limite configurado. Tente aumentar o tempo limite nas configurações avançadas do job ou verifique por que o endpoint está lento.",
+        "FAILED_SIZE": "A resposta ultrapassou o limite permitido e foi interrompida. Faça o endpoint retornar menos dados.",
+        "FAILED_URL": "Não foi possível interpretar a URL. Verifique se há erros de digitação e se ela começa com http:// ou https://.",
+        "FAILED_INTERNAL": "Ocorreu um erro interno ao executar o job. Se isso continuar acontecendo, entre em contato com nossa equipe de suporte.",
+        "FAILED_OTHERS": "A solicitação falhou por um motivo não especificado.",
+        "FAILED_CHALLENGEPAGE": "Esta URL retornou uma página de verificação contra bots em vez da resposta esperada. Peça ao seu provedor de hospedagem para incluir o {{serviceName}} na lista de permissões ou desative a proteção contra bots para esta URL."
+      },
+      "http": {
+        "3xx": "O servidor retornou um redirecionamento. Por padrão, redirecionamentos são tratados como falha. Você pode ativar \"Trate redirecionamentos com código de status HTTP 3xx como sucesso\" nas configurações avançadas do job ou apontar o job diretamente para o destino do redirecionamento.",
+        "4xx": "O servidor rejeitou a solicitação (erro do cliente). Verifique a URL, o método de solicitação, os cabeçalhos, o corpo e qualquer autenticação necessária.",
+        "5xx": "O servidor encontrou um erro (erro do servidor). Geralmente é um problema do lado do servidor de destino e costuma se resolver sozinho.",
+        "400": "Solicitação inválida: o servidor não conseguiu entender a solicitação. Verifique o corpo, os cabeçalhos e o método da solicitação.",
+        "401": "Não autorizado: o endpoint exige autenticação. Adicione as credenciais necessárias ou um cabeçalho de autorização.",
+        "403": "Proibido: o servidor recusou a solicitação. O endpoint pode bloquear solicitações automatizadas ou exigir autenticação.",
+        "404": "Não encontrado: a URL solicitada não existe no servidor. Verifique se há erros de digitação na URL.",
+        "405": "Método não permitido: o endpoint não aceita este método HTTP. Tente outro método de solicitação.",
+        "429": "Solicitações demais: o servidor está limitando a sua taxa de solicitações. Considere reduzir a frequência de execução do job.",
+        "500": "Erro interno do servidor: algo deu errado no servidor de destino ao processar a solicitação.",
+        "502": "Gateway inválido: um servidor por trás do destino retornou uma resposta inválida.",
+        "503": "Serviço indisponível: o servidor não consegue processar a solicitação no momento, por exemplo, por estar sobrecarregado ou em manutenção.",
+        "504": "Tempo limite do gateway esgotado: um servidor por trás do destino não respondeu a tempo."
+      }
     },
     "fetchedUrl": "URL Buscada",
     "responseHeaders": "Cabeçalhos de resposta",
@@ -221,6 +270,9 @@
       "onDisable": "o cronjob será desativado devido a muitas falhas",
       "onSslCertExpiry": "o certificado TLS do servidor está prestes a expirar"
     },
+    "notifyOnFailureRequiredTimes": "Notificar após",
+    "notifyOnFailureFailures": "falha",
+    "notifyOnFailureFailures_plural": "falhas consecutivas",
     "notifyVia": "Notificar via…",
     "notificationMode": {
       "all": "todos os canais de notificação",
@@ -267,7 +319,8 @@
       "custom": "Personalizado",
       "noExecutionsWarning": "Nenhuma execução determinada. Certifique-se de ter selecionado pelo menos um item em cada campo.",
       "expires": "A programação expira",
-      "expiresAt": "em"
+      "expiresAt": "em",
+      "jobTimezoneNote": "No fuso horário próprio deste job ({{timezone}})."
     },
     "headers": "Cabeçalhos",
     "common": "Comum",
@@ -279,6 +332,8 @@
     "enableJob": "Habilitar job",
     "saveResponses": "Salvar resposta no histórico de jobs",
     "timezone": "Fuso horário",
+    "localTimezone": "Fuso horário local",
+    "jobTimezone": "Fuso horário do job",
     "editJob": "Editar cronjob",
     "editJobHeading": "Editar cronjob: {{jobTitle}}",
     "jobHistoryHeading": "Histórico de execução: {{jobTitle}}",
@@ -307,6 +362,34 @@
     "failedToCreate": "Falha ao criar cronjob. Por favor, tente novamente mais tarde.",
     "created": "O cronjob foi criado com sucesso.",
     "cantDeleteMonitorJob": "Este trabalho é usado para um monitor de status e, portanto, não pode ser excluído. Remova primeiro os monitores de status associados e tente novamente.",
+    "curlImport": {
+      "button": "Importar do cURL",
+      "title": "Importar do cURL",
+      "help": "Cole um comando cURL ou wget, ou uma linha completa de crontab. Usaremos esse conteúdo para preencher os campos de URL, método de solicitação, cabeçalhos, corpo, autenticação e agendamento.",
+      "command": "Comando ou linha de crontab",
+      "import": "Importar",
+      "parseError": "Não reconhecemos um comando cURL/wget nem uma linha de crontab no texto informado. Verifique se ele começa com 'curl' ou 'wget' (opcionalmente precedido por um agendamento cron) e se contém uma URL.",
+      "unsupportedMethod": "O método de solicitação '{{method}}' não é compatível. Escolha manualmente um método compatível.",
+      "applied": "Importado: {{parts}}.",
+      "appliedParts": {
+        "url": "URL",
+        "method": "método de solicitação",
+        "headers": "{{count}} cabeçalho",
+        "headers_plural": "{{count}} cabeçalhos",
+        "body": "corpo da solicitação",
+        "auth": "autenticação",
+        "schedule": "cronograma de execução"
+      }
+    },
+    "commandImport": {
+      "title": "Isto parece um comando cURL ou wget",
+      "text": "Em vez de usá-lo como URL, podemos extrair dele a URL, o método de solicitação, os cabeçalhos, o corpo e a autenticação.",
+      "import": "Importar comando"
+    },
+    "crontabImport": {
+      "title": "Isto parece uma linha de crontab",
+      "text": "Podemos extrair dela o cronograma de execução e a URL, o método de solicitação, os cabeçalhos, o corpo e a autenticação."
+    },
     "testRun": {
       "testRun": "Execução de teste",
       "performTestRun": "Execute o teste: {{jobTitle}}",
@@ -332,7 +415,7 @@
       "peer": "Par",
       "redirectNote": {
         "title": "Redirecionamento detectado",
-        "text": "Parece que seu URL redireciona para outro URL. {{nome do serviço}} não segue redirecionamentos automaticamente. Na maioria dos casos, atualizar o URL do trabalho para o destino de redirecionamento resolve esse problema.",
+        "text": "Parece que seu URL redireciona para outro URL. {{serviceName}} não segue redirecionamentos automaticamente. Na maioria dos casos, atualizar o URL do trabalho para o destino de redirecionamento resolve esse problema.",
         "target": "Alvo de redirecionamento",
         "updateUrl": "Atualizar URL do job"
       }
@@ -344,7 +427,7 @@
     "format": {
       "cronTabCurl": "Crontab + curl"
     },
-    "exportData": "Export data",
+    "exportData": "Exportar dados",
     "folder": "Pasta",
     "folders": {
       "manage": "Gerenciar pastas",
@@ -364,6 +447,17 @@
     "move": "Mover",
     "moveText": "Mover item selecionado para:",
     "moveText_plural": "Mova {{count}} itens selecionados para:",
+    "statusBadge": "Selo de status",
+    "statusBadgeFor": "Selo de status de: {{jobTitle}}",
+    "statusBadgeOptions": {
+      "withTitle": "incluir título do job",
+      "withLastExecutionDate": "incluir data da última execução",
+      "withLatency": "incluir duração da última execução"
+    },
+    "statusBadgeURL": "URL do selo",
+    "statusBadgeMarkdown": "Exemplo em Markdown",
+    "statusBadgeURLNote": "Ao compartilhar a URL do selo de status, lembre-se de que qualquer pessoa que a tenha pode ver o status do seu job e as outras informações selecionadas.",
+    "someFailed": "Não foi possível obter alguns dos seus jobs neste momento devido a um problema técnico. Nossa equipe foi notificada. Por favor, tente novamente mais tarde. Se o problema persistir, entre em contato com nossa equipe de suporte.",
     "notifyOnSslCertExpiryLeadTime": "Notificar antes do vencimento",
     "notifyOnSslCertExpiryDays": "dia",
     "notifyOnSslCertExpiryDays_plural": "dias"
@@ -434,7 +528,27 @@
     "cannotDeletePublishedPage": "As páginas de status publicadas não podem ser excluídas. Cancele a publicação da sua página de status primeiro.",
     "statusPageDeleteFailed": "Falha ao excluir a página de status. Por favor, tente novamente mais tarde.",
     "statusPageDeleted": "A página de status foi excluída com sucesso.",
-    "nostatuspages": "Nenhuma página de status encontrada."
+    "nostatuspages": "Nenhuma página de status encontrada.",
+    "incidents": {
+      "title": "Incidentes",
+      "create": "Adicionar incidente",
+      "edit": "Editar incidente: {{title}}",
+      "description": "Descrição",
+      "startDate": "Data de início",
+      "closedDate": "Data de término",
+      "status": "Status",
+      "ongoing": "Em andamento",
+      "resolved": "Resolvido",
+      "noIncidents": "Esta página de status ainda não possui incidentes. Comece clicando em \"Adicionar incidente\".",
+      "created": "O incidente foi criado com sucesso.",
+      "createFailed": "Falha ao criar o incidente. Por favor, tente novamente mais tarde.",
+      "updated": "O incidente foi atualizado com sucesso.",
+      "updateFailed": "Falha ao atualizar o incidente. Verifique sua entrada e tente novamente mais tarde.",
+      "delete": "Excluir incidente: {{title}}",
+      "confirmDelete": "Você realmente deseja excluir este incidente? Esta ação não pode ser desfeita.",
+      "deleted": "O incidente foi excluído com sucesso.",
+      "deleteFailed": "Falha ao excluir o incidente. Por favor, tente novamente mais tarde."
+    }
   },
   "settings": {
     "profile": "Perfil",
@@ -480,6 +594,7 @@
     "subscriptionPending": "Estamos processando seu pedido. Volte em breve!",
     "subscriptionInactive": "No momento, você não é um membro ativo e sustentador.",
     "subscriptionExpiring": "Sua assinatura permanente expira em {{expiresAt}}.",
+    "subscriptionGracePeriod": "Sua extensão gratuita como membro sustentador expira em {{expiresAt}}. Se quiser continuar sendo um membro sustentador, assine novamente clicando em \"Torne-se um membro sustentador\".",
     "becomeASustainingMember": "Torne-se um membro sustentador",
     "learnMore": "Saiba mais",
     "sustainingMemberTeaser": "Você acha {{serviceName}} útil e quer nos apoiar e, ao mesmo tempo, se beneficiar de recompensas exclusivas de associação? Torne-se um Membro Sustentável agora!",
@@ -503,7 +618,7 @@
       "vatNote": "Todos os preços incluem IVA estatutário, se aplicável (dependendo da sua localização). Mais detalhes serão mostrados durante o processo de checkout antes de fazer o pedido.",
       "ready": "Pronto?",
       "amountAMonth": "{{amount}} EUR / mês",
-      "amountAYear": "{{quantidade}} EUR / ano",
+      "amountAYear": "{{amount}} EUR / ano",
       "subscribeNow": "Assine agora",
       "orderNow": "Fazer o checkout",
       "orderText": "Obrigado por nos apoiar! Agora você pode escolher o valor que gostaria de pagar por mês e prosseguir para o checkout.",
