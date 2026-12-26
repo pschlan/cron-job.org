@@ -353,7 +353,7 @@ export default function Dashboard() {
             </Box>
           </Paper>
         </Grid>}
-      {Config.sustainingMembership.box.enable && userProfile && (!userProfile.userSubscription || userProfile.userSubscription.status===SubscriptionStatus.INACTIVE) && (dashboardData.successfulJobs >= Config.sustainingMembership.box.successfulJobsThreshold) && <Grid item xs={12}>
+      {Config.sustainingMembership.box.enable && userProfile && (!userProfile.userSubscription || userProfile.userSubscription.status===SubscriptionStatus.INACTIVE || userProfile.userSubscription.status===SubscriptionStatus.CANCELLED) && (dashboardData.successfulJobs >= Config.sustainingMembership.box.successfulJobsThreshold) && <Grid item xs={12}>
           <Paper>
             <Title>{t('dashboard.likeService', { serviceName: Config.productName })}</Title>
             <Box pl={2} pr={2} pt={1} pb={2}>
