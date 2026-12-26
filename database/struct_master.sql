@@ -41,16 +41,6 @@ CREATE TABLE `user` (
   KEY `email` (`email`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
 
-CREATE TABLE `user_pwreset` (
-  `userid` int(11) NOT NULL DEFAULT '0',
-  `expires` int(11) NOT NULL DEFAULT '0',
-  `token` varchar(16) COLLATE utf8_unicode_ci NOT NULL DEFAULT '',
-  `password` varchar(40) COLLATE utf8_unicode_ci NOT NULL DEFAULT '',
-  `password_salt` varchar(16) COLLATE utf8_unicode_ci NOT NULL DEFAULT '',
-  PRIMARY KEY (`userid`),
-  KEY `expires` (`expires`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
-
 CREATE TABLE `user_schedule_load` (
   `userid` int(11) NOT NULL DEFAULT '0',
   `load` FLOAT NOT NULL,
