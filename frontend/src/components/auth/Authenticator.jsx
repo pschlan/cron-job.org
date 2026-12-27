@@ -51,7 +51,7 @@ export default function Authenticator({ children }) {
   return <>
     {auth && auth.session ? <><SessionKeepalive />{children}</> : <>
       <div className={classes.root}>
-        <Container component="main" maxWidth="xs">
+        <Container component="main" maxWidth="sm">
           <div className={classes.paper}>
             <Link component={RouterLink} to='/'><img src={authLogo} alt={Config.productName} className={classes.logo} /></Link>
             <Paper className={classes.formPaper}>
