@@ -5,7 +5,7 @@ import { exportToCrontab } from '../../utils/JobExporter';
 
 const useStyles = makeStyles(() => ({
   code: {
-    fontFamily: '"Roboto Mono", courier',
+    fontFamily: 'ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace',
     whiteSpace: 'pre-wrap'
   }
 }));

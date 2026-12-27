@@ -12,7 +12,7 @@ export default function Heading({ children, actionButtons, otherElements }) {
   const classes = useStyles();
   const { isMobile } = useViewport();
 
-  const heading = <Typography style={{display:'block'}} component="h1" variant="h4" color="primary" noWrap>
+  const heading = <Typography style={{display:'block'}} component="h1" variant="h4" noWrap>
     {children}
   </Typography>;
 

@@ -9,7 +9,6 @@ import {
   DialogContentText, DialogActions, InputAdornment,
   Box, RadioGroup, Radio, Checkbox, Typography, Link as MuiLink
 } from '@material-ui/core';
-import { grey } from '@material-ui/core/colors';
 import { Alert, AlertTitle } from '@material-ui/lab';
 import { useSnackbar } from 'notistack';
 
@@ -68,7 +67,9 @@ import JobStatusBadgeDialog from './JobStatusBadgeDialog';
 const useStyles = makeStyles((theme) => ({
   paper: {
     padding: theme.spacing(2),
-    marginBottom: theme.spacing(2)
+    marginBottom: theme.spacing(2),
+    borderTopLeftRadius: 0,
+    borderTopRightRadius: 0
   },
   tabPanel: {
     padding: theme.spacing(0)
@@ -80,7 +81,7 @@ const useStyles = makeStyles((theme) => ({
       marginBottom: theme.spacing(2)
     },
     border: `1px solid ${theme.palette.divider}`,
-    borderRadius: theme.spacing(0.5),
+    borderRadius: theme.shape.borderRadius,
     '& legend': {
       padding: theme.spacing(0, 1)
     }
@@ -98,9 +99,10 @@ const useStyles = makeStyles((theme) => ({
   },
   requestBody: {
     '& textarea': {
-      fontFamily: '"Roboto Mono", courier',
+      fontFamily: 'ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace',
       padding: 'inherit',
-      border: `1px solid ${grey[500]}`,
+      border: `1px solid ${theme.palette.divider}`,
+      borderRadius: theme.shape.borderRadius,
     }
   },
   formControl: {

@@ -1,6 +1,5 @@
 import React, { useRef, useState } from 'react';
 import { Button, Dialog, DialogActions, DialogContent, DialogTitle, FormControl, InputLabel, MenuItem, Select, TextField, makeStyles } from '@material-ui/core';
-import { grey } from '@material-ui/core/colors';
 import { useTranslation } from 'react-i18next';
 import ValidatingTextField from '../misc/ValidatingTextField';
 import { useSnackbar } from 'notistack';
@@ -17,7 +16,8 @@ const useStyles = makeStyles(theme => ({
   descriptionField: {
     '& textarea': {
       padding: 'inherit',
-      border: `1px solid ${grey[500]}`
+      border: `1px solid ${theme.palette.divider}`,
+      borderRadius: theme.shape.borderRadius
     }
   }
 }));

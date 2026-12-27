@@ -14,7 +14,8 @@ import CheckBoxBlankIcon from '@material-ui/icons/CheckBoxOutlineBlank';
 const useStyles = makeStyles(theme => ({
   table: {
     '& th': {
-      fontWeight: 'bold'
+      fontWeight: 600,
+      color: theme.palette.text.secondary
     },
     '& tr': {
       backgroundColor: theme.palette.background.paper

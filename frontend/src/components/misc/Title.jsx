@@ -13,7 +13,7 @@ export default function Title({ children, actionButtons }) {
   const classes = useStyles();
   const { isMobile } = useViewport();
 
-  const heading = <Typography style={{display:'block'}} component="div" variant="h6" color="primary" className={classes.title} noWrap>
+  const heading = <Typography style={{display:'block'}} component="div" variant="h6" className={classes.title} noWrap>
     {children}
   </Typography>;
 

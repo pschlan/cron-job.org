@@ -203,7 +203,7 @@ function SustainingMembershipBox({ onOpen }) {
           <LearnMoreIcon />
         </Box>
         <Box className={classes.membershipBody}>
-          <Typography variant='h6' color='primary'>
+          <Typography variant='h6'>
             {t('settings.sustainingMembership')}
           </Typography>
           <Typography variant='body2' className={classes.membershipText}>

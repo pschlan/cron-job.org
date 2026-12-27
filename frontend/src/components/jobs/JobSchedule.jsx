@@ -59,7 +59,7 @@ const useStyles = makeStyles((theme) => ({
   crontabExpression: {
     marginTop: theme.spacing(2),
     '& input': {
-      fontFamily: '"Roboto Mono", courier',
+      fontFamily: 'ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace',
       textAlign: 'center'
     }
   },

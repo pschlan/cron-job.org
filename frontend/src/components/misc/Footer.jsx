@@ -52,7 +52,7 @@ export default function Footer({ narrow = false }) {
 
   return <>
     {showLanguageDialog && <LanguageSelectorDialog onClose={() => setShowLanguageDialog(false)} />}
-    <Typography variant="body2" color="textSecondary" align="center">
+    <Typography variant="body2" color="textSecondary" align="center" style={{lineHeight: 1.8}}>
       {!narrow && <><Copyright /> | </>}
       <><LanguageIcon className={classes.icon} /><Link color="inherit" className={classes.link} onClick={() => setShowLanguageDialog(true)}>{Config.languages[languageCode]}</Link></>
       {(Config.footerLinks || []).map(link => <React.Fragment key={link.title}> | <link.icon className={classes.icon} /><Link color="inherit" href={link.href} target={link.target}>{t(link.title)}</Link></React.Fragment>)}

@@ -34,6 +34,9 @@ const useStyles = makeStyles((theme) => ({
     position: 'relative',
     whiteSpace: 'nowrap',
     width: props => props.drawerWidth,
+    backgroundColor: theme.palette.background.paper,
+    borderRight: `1px solid ${theme.palette.divider}`,
+    boxShadow: 'none',
     transition: theme.transitions.create('width', {
       easing: theme.transitions.easing.sharp,
       duration: theme.transitions.duration.enteringScreen
@@ -55,10 +58,11 @@ const useStyles = makeStyles((theme) => ({
     flexGrow: 1,
     height: '100vh',
     overflow: 'auto',
+    backgroundColor: theme.palette.background.default
   },
   appBarSpacer: theme.mixins.toolbar,
   container: {
-    paddingTop: theme.spacing(4),
+    paddingTop: theme.spacing(3),
     paddingBottom: theme.spacing(4),
   },
   containerMobile: {
@@ -66,8 +70,9 @@ const useStyles = makeStyles((theme) => ({
     paddingRight: theme.spacing(1)
   },
   appBar: {
-    backgroundColor: '#c33d1b',
+    backgroundColor: theme.palette.primary.main,
     zIndex: theme.zIndex.drawer + 1,
+    boxShadow: 'none',
     transition: theme.transitions.create(['width', 'margin'], {
       easing: theme.transitions.easing.sharp,
       duration: theme.transitions.duration.leavingScreen,

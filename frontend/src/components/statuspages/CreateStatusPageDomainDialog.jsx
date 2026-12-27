@@ -7,7 +7,6 @@ import { RegexPatterns } from '../../utils/Constants';
 import { createStatusPageDomain } from '../../utils/API';
 import { Alert, AlertTitle } from '@material-ui/lab';
 import DomainIcon from '@material-ui/icons/DnsOutlined';
-import { grey } from '@material-ui/core/colors';
 import { Config } from '../../utils/Config';
 
 const useStyles = makeStyles(theme => ({
@@ -24,7 +23,8 @@ const useStyles = makeStyles(theme => ({
     marginTop: theme.spacing(2),
     padding: theme.spacing(1),
     fontFamily: 'courier',
-    backgroundColor: grey[100]
+    backgroundColor: theme.palette.action.hover,
+    borderRadius: theme.shape.borderRadius
   },
 }));
 
