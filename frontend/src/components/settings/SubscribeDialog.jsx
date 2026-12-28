@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { CircularProgress, Paper, Button, Dialog, DialogActions, DialogContent, DialogTitle, makeStyles, TableCell, TableHead, Table, TableRow, TableBody, Box, Typography } from '@material-ui/core';
 import { useTranslation } from 'react-i18next';
 import { Config } from '../../utils/Config';
@@ -191,15 +191,33 @@ export default function SubscribeDialog({ onClose }) {
   const [ isLoadingOrder, setIsLoadingOrder ] = useState(false);
   const [ productId, setProductId ] = useState(defaultProductId);
 
-  function startOrder() {
-    setIsLoadingOrder(true);
+  useEffect(() => {
+    function resetLoading() {
+      setIsLoadingOrder(false);
+    }
 
-    window.location.href =
-      Config.sustainingMembership.paddle.paymentUrl(t('landingLocale'))
-        + '#userId=' + userProfile.userId
-        + '&email=' + encodeURIComponent(userProfile.userProfile.email)
-        + '&product=' + productId
-        + '&locale=' + t('paddleLocale');
+    window.addEventListener('pageshow', resetLoading);
+    window.addEventListener('popstate', resetLoading);
+    return () => {
+      window.removeEventListener('pageshow', resetLoading);
+      window.removeEventListener('popstate', resetLoading);
+    };
+  }, []);
+
+  function startOrder() {
+    const paymentUrl = Config.sustainingMembership.paddle && Config.sustainingMembership.paddle.paymentUrl;
+    if (typeof paymentUrl !== 'function' || !userProfile || !userProfile.userId) {
+      return;
+    }
+
+    const checkoutUrl = paymentUrl(t('landingLocale'))
+      + '#userId=' + userProfile.userId
+      + '&email=' + encodeURIComponent(userProfile.userProfile.email)
+      + '&product=' + productId
+      + '&locale=' + t('paddleLocale');
+
+    setIsLoadingOrder(true);
+    window.location.assign(checkoutUrl);
   }
 
   const comparisonRows = [

@@ -544,6 +544,7 @@ export default function Settings() {
                   <Button
                     size='small'
                     variant='contained'
+                    color='primary'
                     startIcon={<LearnMoreIcon />}
                     onClick={() => setShowSubscribeDialog(true)}
                     float='right'
