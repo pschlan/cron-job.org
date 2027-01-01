@@ -478,6 +478,7 @@
     "subscriptionExpiring": "您的 Sustaining 會員資格將於 {{expiresAt}} 到期。",
     "becomeASustainingMember": "成為 Sustaining 會員",
     "learnMore": "了解更多",
+    "viewBenefits": "查看權益",
     "sustainingMemberTeaser": "您覺得 {{serviceName}} 有用嗎？想支持我們並同時從獨家會員獎勵中受益嗎？現在就成為 Sustaining 會員吧！",
     "manageSubscriptionFailed": "無法載入訂閱管理入口，請稍後重試或聯繫我們的支援團隊。",
     "subscribeDialog": {

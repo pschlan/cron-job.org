@@ -486,6 +486,7 @@
     "subscriptionGracePeriod": "Az ingyenes fenntartó tagsági meghosszabbítása {{expiresAt}}-én lejár. Ha szeretné folytatni a fenntartó tag státuszát, kérjük, iratkozzon fel újra a \"Fenntartó Taggá válás\" gombra kattintva.",
     "becomeASustainingMember": "Lépjen be fenntartó tagnak",
     "learnMore": "Tudjon meg többet",
+    "viewBenefits": "Előnyök megtekintése",
     "sustainingMemberTeaser": "Hasznosnak találja a {{serviceName}} szolgáltatást, és szeretne támogatni minket, miközben exkluzív tagsági jutalmakból is részesül? Most lépjen be Fenntartó Tagnak!",
     "manageSubscriptionFailed": "Nem sikerült betölteni az előfizetés kezelő portálját. Kérjük, próbálkozzon később, vagy lépjen kapcsolatba az ügyfélszolgálatunkkal.",
     "subscribeDialog": {

@@ -483,6 +483,7 @@
     "subscriptionExpiring": "Twoje członkostwo wspierające wygasa {{expiresAt}}.",
     "becomeASustainingMember": "Zostań członkiem wspierającym",
     "learnMore": "Dowiedz się więcej",
+    "viewBenefits": "Zobacz korzyści",
     "sustainingMemberTeaser": "Czy uważasz usługę {{serviceName}} za przydatną i chcesz nas wesprzeć oraz jednocześnie skorzystać z ekskluzywnych nagród dla członków? Zostań członkiem wspierającym już teraz!",
     "manageSubscriptionFailed": "Nie udało się załadować portalu zarządzania subskrypcją. Spróbuj ponownie później lub skontaktuj się z naszym zespołem pomocy.",
     "subscribeDialog": {

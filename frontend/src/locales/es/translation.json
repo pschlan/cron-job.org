@@ -514,6 +514,7 @@
     "subscriptionGracePeriod": "Tu extensión gratuita de membresía expira el {{expiresAt}}. Para continuar, vuelve a suscribirte haciendo clic en \"Convertirse en miembro de apoyo\".",
     "becomeASustainingMember": "Convertirse en miembro de apoyo",
     "learnMore": "Más información",
+    "viewBenefits": "Ver beneficios",
     "sustainingMemberTeaser": "¿Encuentras útil {{serviceName}} y quieres apoyarnos mientras obtienes beneficios exclusivos? ¡Conviértete en miembro de apoyo ahora!",
     "manageSubscriptionFailed": "No se pudo cargar el portal de gestión de suscripción. Por favor, inténtalo más tarde o contacta a soporte.",
     "subscribeDialog": {

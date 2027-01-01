@@ -483,6 +483,7 @@
     "subscriptionExpiring": "Il tuo abbonamento come utente sostenitore scadrà il {{expiresAt}}.",
     "becomeASustainingMember": "Diventa un utente sostenitore",
     "learnMore": "Scopri di più",
+    "viewBenefits": "Vedi i vantaggi",
     "sustainingMemberTeaser": "Trovi {{serviceName}} utile e vuoi supportarci e al tempo stesso beneficiare di riconoscimenti esclusivi?  Diventa un utente sostenitore ora!",
     "manageSubscriptionFailed": "Impossibile caricare il portale di gestione degli abbonamenti. Riprova più tardi o contatta il nostro team di supporto.",
     "subscribeDialog": {

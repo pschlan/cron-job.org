@@ -576,6 +576,7 @@
     "subscriptionGracePeriod": "Ihre kostenlose Fördermitgliedschaftsverlängerung endet am {{expiresAt}}. Wenn Sie weiterhin Fördermitglied bleiben möchten, klicken Sie bite auf \"Fördermitglied werden\".",
     "becomeASustainingMember": "Fördermitglied werden",
     "learnMore": "Mehr erfahren",
+    "viewBenefits": "Vorteile anzeigen",
     "sustainingMemberTeaser": "Finden Sie {{serviceName}} nützlich und möchten uns unterstützen und gleichzeitig von exklusiven Vorteilen profitieren? Werden Sie ein Fördermitglied!",
     "manageSubscriptionFailed": "Fehler beim Laden des Abo-Verwaltungs-Portals. Bitte versuchen Sie es später erneut oder kontaktieren Sie unser Support-Team.",
     "orderFailed": "Fehler beim Laden des Kaufabwicklungs-Portals. Bitte versuchen Sie es später erneut oder kontaktieren Sie unser Support-Team.",

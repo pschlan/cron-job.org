@@ -91,6 +91,7 @@ export default function Settings() {
   const [ showChangeEmail, setShowChangeEmail ] = useState(false);
   const [ showDeleteAccount, setShowDeleteAccount ] = useState(false);
   const [ showSubscribeDialog, setShowSubscribeDialog ] = useState(false);
+  const [ showBenefitsDialog, setShowBenefitsDialog ] = useState(false);
 
   const [ isLoadingMFADevices, setIsLoadingMFADevices ] = useState(true);
   const [ mfaDevices, setMFADevices ] = useState([]);
@@ -239,6 +240,7 @@ export default function Settings() {
   }
 
   const isCancelledSubscription = userProfile && userProfile.userSubscription && userProfile.userSubscription.status === SubscriptionStatus.CANCELLED;
+  const canViewBenefits = userProfile && userProfile.userSubscription && (userProfile.userSubscription.status === SubscriptionStatus.ACTIVE || userProfile.userSubscription.status === SubscriptionStatus.EXPIRING);
   const isPaymentReturn = window && window.location && window.location.search === '?checkoutSuccess=true';
 
   useEffect(() => {
@@ -551,6 +553,16 @@ export default function Settings() {
                     >
                     {t(isCancelledSubscription ? 'settings.becomeASustainingMember' : 'settings.learnMore')}
                   </Button>}
+                {canViewBenefits &&
+                  <Button
+                    size='small'
+                    variant='contained'
+                    startIcon={<LearnMoreIcon />}
+                    onClick={() => setShowBenefitsDialog(true)}
+                    float='right'
+                    >
+                    {t('settings.viewBenefits')}
+                  </Button>}
               </ButtonGroup>
             </Grid>
           </Grid>
@@ -706,6 +718,7 @@ export default function Settings() {
     {showChangeEmail && <ChangeEmailAddressDialog currentEmailAddress={email} onClose={() => setShowChangeEmail(false)} />}
     {showDeleteAccount && <DeleteAccountDialog currentEmailAddress={email} onClose={() => setShowDeleteAccount(false)} />}
     {showSubscribeDialog && <SubscribeDialog onClose={() => setShowSubscribeDialog(false)} />}
+    {showBenefitsDialog && <SubscribeDialog benefitsOnly onClose={() => setShowBenefitsDialog(false)} />}
     {showCreateMFADevice && <CreateMFADeviceDialog onClose={() => setShowCreateMFADevice(false)} onRefreshMFADevices={() => refreshMFADevices()} username={email} />}
     {deleteMFADevice!==null && <DeleteMFADeviceDialog mfaDevice={deleteMFADevice} onClose={() => setDeleteMFADevice(null)} onRefreshMFADevices={() => refreshMFADevices()} />}
     {showApiKey!==null && <ShowAPIKeyDialog apiKey={showApiKey} onClose={() => setShowApiKey(null)} />}

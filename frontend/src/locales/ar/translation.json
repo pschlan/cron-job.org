@@ -642,6 +642,7 @@
     "subscriptionGracePeriod": "ستنتهي فترة التمديد المجانية لعضويتك الداعمة في {{expiresAt}}. إذا كنت ترغب في الاستمرار، يرجى إعادة الاشتراك بالنقر على \"كن عضوًا داعمًا\".",
     "becomeASustainingMember": "كن عضوًا داعمًا",
     "learnMore": "اعرف المزيد",
+    "viewBenefits": "عرض المزايا",
     "sustainingMemberTeaser": "هل تجد {{serviceName}} مفيدًا وترغب في دعمنا والاستفادة من مزايا العضوية الحصرية؟ كن عضوًا داعمًا الآن!",
     "manageSubscriptionFailed": "فشل تحميل بوابة إدارة الاشتراك. يرجى المحاولة لاحقًا أو التواصل مع الدعم.",
     "subscribeDialog": {

@@ -597,6 +597,7 @@
     "subscriptionGracePeriod": "Sua extensão gratuita como membro sustentador expira em {{expiresAt}}. Se quiser continuar sendo um membro sustentador, assine novamente clicando em \"Torne-se um membro sustentador\".",
     "becomeASustainingMember": "Torne-se um membro sustentador",
     "learnMore": "Saiba mais",
+    "viewBenefits": "Ver benefícios",
     "sustainingMemberTeaser": "Você acha {{serviceName}} útil e quer nos apoiar e, ao mesmo tempo, se beneficiar de recompensas exclusivas de associação? Torne-se um Membro Sustentável agora!",
     "manageSubscriptionFailed": "Falha ao carregar o portal de gerenciamento de assinaturas. Tente novamente mais tarde ou entre em contato com nossa equipe de suporte.",
     "subscribeDialog": {

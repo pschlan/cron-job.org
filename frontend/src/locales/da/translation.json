@@ -491,6 +491,7 @@
     "subscriptionGracePeriod": "Din gratis forlængelse udløber den {{expiresAt}}. For at fortsætte som støttemedlem, genabonner venligst.",
     "becomeASustainingMember": "Bliv støttemedlem",
     "learnMore": "Læs mere",
+    "viewBenefits": "Se fordele",
     "sustainingMemberTeaser": "Vil du støtte os og samtidig få eksklusive fordele? Bliv støttemedlem nu!",
     "manageSubscriptionFailed": "Kunne ikke indlæse abonnementshåndtering. Prøv igen senere eller kontakt support.",
     "subscribeDialog": {

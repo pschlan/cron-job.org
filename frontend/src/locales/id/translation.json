@@ -514,6 +514,7 @@
     "subscriptionGracePeriod": "Perpanjangan keanggotaan pendukung gratis Anda akan berakhir pada {{expiresAt}}. Jika Anda ingin terus menjadi anggota pendukung, silakan berlangganan kembali dengan mengklik \"Menjadi Anggota Pendukung\".",
     "becomeASustainingMember": "Menjadi anggota pendukung",
     "learnMore": "Pelajari lebih lanjut",
+    "viewBenefits": "Lihat manfaat",
     "sustainingMemberTeaser": "Apakah Anda merasa {{serviceName}} bermanfaat dan ingin mendukung kami dan pada saat yang sama mendapat manfaat dari hadiah keanggotaan eksklusif? Jadilah Anggota Pendukung sekarang!",
     "manageSubscriptionFailed": "Gagal memuat portal manajemen langganan. Silakan coba lagi nanti atau hubungi tim dukungan kami.",
     "subscribeDialog": {

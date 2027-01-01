@@ -486,6 +486,7 @@
     "subscriptionGracePeriod": "Ücretsiz destekleyici üyelik uzatma süreniz {{expiresAt}} tarihinde sona eriyor. Destekleyici üye olarak devam etmek istiyorsanız, \"Destekleyici Üye Ol\" butonuna tıklayarak tekrar abone olun.",
     "becomeASustainingMember": "Destekleyici üye ol",
     "learnMore": "Daha fazla bilgi",
+    "viewBenefits": "Avantajları görüntüle",
     "sustainingMemberTeaser": "{{serviceName}}'i faydalı buluyor ve aynı zamanda özel üyelik avantajlarından yararlanarak desteklemek mi istiyorsunuz? Hemen Destekleyici Üye olun!",
     "manageSubscriptionFailed": "Abonelik yönetim portalı yüklenemedi. Lütfen daha sonra tekrar deneyin veya destek ekibimizle iletişime geçin.",
     "subscribeDialog": {

@@ -576,6 +576,7 @@
     "subscriptionGracePeriod": "Your free sustaining membership extension is expiring at {{expiresAt}}. If you want to continue being a sustaining member, please re-subscribe by clicking \"Become A Sustaining Member\".",
     "becomeASustainingMember": "Become a sustaining member",
     "learnMore": "Learn more",
+    "viewBenefits": "View benefits",
     "sustainingMemberTeaser": "Do you find {{serviceName}} useful and want to support us and at the same time benefit from exclusive membership rewards? Become a Sustaining Member now!",
     "manageSubscriptionFailed": "Failed to load subscription management portal. Please try again later or contact our support team.",
     "subscribeDialog": {

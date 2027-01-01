@@ -26,6 +26,10 @@ const useStyles = makeStyles(theme => ({
     flex: '1.35 1 0',
     minWidth: 0
   },
+  comparisonFull: {
+    flex: '1 1 auto',
+    width: '100%'
+  },
   contribution: {
     flex: '1 1 0',
     minWidth: 0
@@ -178,7 +182,7 @@ function AmountTiles({ amounts, prefix, productId, onSelect, formatLabel, isMobi
   </Box>;
 }
 
-export default function SubscribeDialog({ onClose }) {
+export default function SubscribeDialog({ onClose, benefitsOnly = false }) {
   const classes = useStyles();
   const { t } = useTranslation();
   const { isMobile } = useViewport();
@@ -274,7 +278,7 @@ export default function SubscribeDialog({ onClose }) {
       </Typography>
 
       <Box className={`${classes.columns}${isMobile ? ' ' + classes.columnsStacked : ''}`}>
-        <Box className={classes.comparison}>
+        <Box className={`${classes.comparison}${benefitsOnly ? ' ' + classes.comparisonFull : ''}`}>
           {isMobile
             ? <MobileComparison rows={comparisonRows} t={t} classes={classes} />
             : <Paper variant='outlined' className={classes.tableWrap}>
@@ -296,12 +300,12 @@ export default function SubscribeDialog({ onClose }) {
               </Table>
             </Paper>}
 
-          <Typography variant='body2' color='textSecondary'>
+          {!benefitsOnly && <Typography variant='body2' color='textSecondary'>
             {t('settings.subscribeDialog.freeRemains')}
-          </Typography>
+          </Typography>}
         </Box>
 
-        <Box className={classes.contribution}>
+        {!benefitsOnly && <Box className={classes.contribution}>
           <Typography variant='subtitle1'>{t('settings.subscribeDialog.chooseAmount')}</Typography>
           <Typography variant='body2' color='textSecondary'>
             {t('settings.subscribeDialog.chooseAmountHint')}
@@ -338,14 +342,14 @@ export default function SubscribeDialog({ onClose }) {
           <Typography variant='caption' className={classes.vatNote}>
             {t('settings.subscribeDialog.vatNote')}
           </Typography>
-        </Box>
+        </Box>}
       </Box>
     </DialogContent>
     <DialogActions className={isMobile ? classes.actionsMobile : undefined}>
       <Button autoFocus onClick={onClose} fullWidth={isMobile}>
         {t('common.close')}
       </Button>
-      <Button
+      {!benefitsOnly && <Button
         variant='contained'
         color='primary'
         startIcon={isLoadingOrder ? <CircularProgress size={18} color='inherit' /> : <LoyaltyIcon />}
@@ -354,7 +358,7 @@ export default function SubscribeDialog({ onClose }) {
         fullWidth={isMobile}
         >
         {t('settings.subscribeDialog.continue')}
-      </Button>
+      </Button>}
     </DialogActions>
   </Dialog>;
 }

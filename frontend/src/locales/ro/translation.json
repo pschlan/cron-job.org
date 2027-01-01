@@ -483,6 +483,7 @@
     "subscriptionExpiring": "Calitatea ta de membru susținător expiră la {{expiresAt}}.",
     "becomeASustainingMember": "Deveno un membru susținător",
     "learnMore": "Află mai multe",
+    "viewBenefits": "Vezi beneficiile",
     "sustainingMemberTeaser": "Consideri util {{serviceName}} și vrei să ne susții și, în același timp, să beneficiezi de recompense exclusive de membru? Devino membru susținător acum!",
     "manageSubscriptionFailed": "Nu s-a putut încărca portalul de gestionare a abonamentelor. Te rugăm să încerci din nou mai târziu sau să contactezi echipa noastră de asistență.",
     "subscribeDialog": {

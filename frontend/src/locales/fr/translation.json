@@ -446,6 +446,7 @@
     "subscriptionExpiring": "Votre abonnement expire à {{expiresAt}}.",
     "becomeASustainingMember": "Devenir supporter",
     "learnMore": "En savoir plus",
+    "viewBenefits": "Voir les avantages",
     "sustainingMemberTeaser": "Vous trouvez {{serviceName}} utile et souhaitez nous soutenir tout en bénéficiant de récompenses exclusives ? Devenez un supporter maintenant !",
     "manageSubscriptionFailed": "Impossible de charger le portail de gestion des abonnements. Veuillez réessayer plus tard ou contacter notre équipe d'assistance.",
     "subscribeDialog": {
